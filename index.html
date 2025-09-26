@@ -1,0 +1,2674 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <title>Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="icon" href="uploads/uploads/logo-653a77791f864.png">
+
+    <link rel="stylesheet" href="front/assets/bootstrap-5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="front/assets/fontawesome-free-6.4.0-web/css/all.min.css">
+    <link rel="stylesheet" href="front/assets/jquery-ui/jquery-ui.min.css">
+    <link rel="stylesheet" href="front/css/header-footer-banner.css">
+    <link rel="stylesheet" href="front/css/header-footer-banner-responsive.css">
+    <link rel="stylesheet" href="toastr/toastr.css">
+    <link rel="stylesheet" href="css2?family=Roboto:wght@100;300;400;500;700;900&display=swap">
+    <link rel="stylesheet" href="css2-1?family=Source+Sans+3:wght@200;300;400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet"
+        href="css2-2?family=Barlow+Semi+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="front/assets/fancybox/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="front/assets/owl/owl.carousel.min.css">
+    <link rel="stylesheet" href="front/css/home.css">
+    <link rel="stylesheet" href="front/css/home-responsive.css">
+    <style>
+        .image-card {
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .image-card-inner {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            aspect-ratio: 3/4;
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(0%) brightness(100%);
+            transition: all 0.3s ease-in-out;
+        }
+
+        .image-card-title {
+            position: absolute;
+            bottom: 15px;
+            left: 15px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: white;
+            z-index: 2;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.6);
+        }
+
+        /* ✅ Active hovered card */
+        .image-card.active img {
+            filter: grayscale(0%) brightness(100%);
+            transform: scale(1.03);
+            z-index: 2;
+        }
+
+        /* ✅ Other cards become grayscale */
+        .image-card.inactive img {
+            filter: grayscale(100%) brightness(80%);
+        }
+    </style>
+
+
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="100">
+
+    <header class="page-header desk">
+        <div class="container">
+            <div class="row">
+                <div class="col-2 left">
+                    <a href="index.html" class="logo">
+                        <img src="uploads/uploads/logo-653a7779207c4.png" alt="Logo" class="img-fluid">
+                    </a>
+                </div>
+                <div class="col-8">
+                    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+                        <div class="collapse navbar-collapse" id="main_nav">
+                            <ul class="navbar-nav">
+                                <li class="nav-item active"> <a class="nav-link" href="index.html">Home </a> </li>
+                                <li class="nav-item"><a class="nav-link" href="about-us.html"> About us</a></li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        Vacation Rentals
+                                    </a>
+                                    <ul class="dropdown-menu">
+
+                                        <li><a class="dropdown-item" href="properties/location/isle-of-palms.html">Isle
+                                                of Palms</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="properties/location/surfside-beach.html">Surfside Beach</a></li>
+                                        <li><a class="dropdown-item" href="properties/location/johns-island.html">Johns
+                                                Island</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="properties/location/mount-pleasant.html">Mount Pleasant</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="properties/location/north-charleston.html">North Charleston</a>
+                                        </li>
+                                        <li><a class="dropdown-item"
+                                                href="properties/location/charleston.html">Charleston</a></li>
+                                        <li><a class="dropdown-item" href="properties/location/folly-beach.html">Folly
+                                                Beach</a></li>
+                                        <li><a class="dropdown-item" href="properties/location/myrtle-beach.html">Myrtle
+                                                Beach</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="properties/location/edisto-island.html">Edisto Island</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="properties/location/north-myrtle-beach.html">North Myrtle
+                                                Beach</a></li>
+
+                                    </ul>
+                                </li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                        aria-expanded="false">
+                                        Attractions
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="attractions/location/isle-of-palms.html">Isle
+                                                of Palms</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="attractions/location/surfside-beach.html">Surfside Beach</a></li>
+                                        <li><a class="dropdown-item" href="attractions/location/johns-island.html">Johns
+                                                Island</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="attractions/location/mount-pleasant.html">Mount Pleasant</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="attractions/location/north-charleston.html">North Charleston</a>
+                                        </li>
+                                        <li><a class="dropdown-item"
+                                                href="attractions/location/charleston.html">Charleston</a></li>
+                                        <li><a class="dropdown-item" href="attractions/location/folly-beach.html">Folly
+                                                Beach</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="attractions/location/myrtle-beach.html">Myrtle Beach</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="attractions/location/edisto-island.html">Edisto Island</a></li>
+                                        <li><a class="dropdown-item"
+                                                href="attractions/location/north-myrtle-beach.html">North Myrtle
+                                                Beach</a></li>
+
+                                    </ul>
+                                </li>
+
+                                <li class="nav-item"><a class="nav-link" href="contact-us.html"> Contact us </a></li>
+
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+                <div class="col-2 right">
+                    <ul class="social-bar">
+                        <a href="#south-carolina-vacation-destinations" class="main-btn">Book Now</a>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <header class="page-header mob">
+        <div class="container">
+            <div class="row">
+                <a href="index.html" class="logo">
+                    <img src="uploads/uploads/logo-653a7779207c4.png" alt="Logo" class="img-fluid">
+                </a>
+                <div class="menu-toggle1" id="menu-toggle1"><i class="fa fa-bars"></i></div>
+                <div class="menu-bar-in" id="tag1">
+                    <div class="mobile-nav">
+                        <div class="mobile-menu-logo">
+                            <a href="index.html" class="logo">
+                                <img src="uploads/uploads/logo-653a7779207c4.png" alt="Logo" class="img-fluid">
+                            </a>
+                            <span id="close-menu"><i class="fa fa-times" id="close-menu1"></i></span>
+                        </div>
+                        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+                            <div class="navbar-collapse" id="main_nav">
+                                <ul class="navbar-nav">
+                                    <li class="nav-item active"> <a class="nav-link" href="index.html">Home </a> </li>
+                                    <li class="nav-item"><a class="nav-link" href="about-us.html"> About us</a></li>
+                                    <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Vacation Rentals
+                                        </a>
+                                        <ul class="dropdown-menu">
+
+                                            <li><a class="dropdown-item"
+                                                    href="properties/location/isle-of-palms.html">Isle of Palms</a>
+                                            </li>
+                                            <li><a class="dropdown-item"
+                                                    href="properties/location/surfside-beach.html">Surfside Beach</a>
+                                            </li>
+                                            <li><a class="dropdown-item"
+                                                    href="properties/location/johns-island.html">Johns Island</a></li>
+                                            <li><a class="dropdown-item"
+                                                    href="properties/location/mount-pleasant.html">Mount Pleasant</a>
+                                            </li>
+                                            <li><a class="dropdown-item"
+                                                    href="properties/location/north-charleston.html">North
+                                                    Charleston</a></li>
+                                            <li><a class="dropdown-item"
+                                                    href="properties/location/charleston.html">Charleston</a></li>
+                                            <li><a class="dropdown-item"
+                                                    href="properties/location/folly-beach.html">Folly Beach</a></li>
+                                            <li><a class="dropdown-item"
+                                                    href="properties/location/myrtle-beach.html">Myrtle Beach</a></li>
+                                            <li><a class="dropdown-item"
+                                                    href="properties/location/edisto-island.html">Edisto Island</a>
+                                            </li>
+                                            <li><a class="dropdown-item"
+                                                    href="properties/location/north-myrtle-beach.html">North Myrtle
+                                                    Beach</a></li>
+
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item dropdown">
+                                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                                            data-bs-toggle="dropdown" aria-expanded="false">
+                                            Attractions
+                                        </a>
+                                        <ul class="dropdown-menu">
+                                            <li><a class="dropdown-item"
+                                                    href="attractions/location/isle-of-palms.html">Isle of Palms</a>
+                                            </li>
+                                            <li><a class="dropdown-item"
+                                                    href="attractions/location/surfside-beach.html">Surfside Beach</a>
+                                            </li>
+                                            <li><a class="dropdown-item"
+                                                    href="attractions/location/johns-island.html">Johns Island</a></li>
+                                            <li><a class="dropdown-item"
+                                                    href="attractions/location/mount-pleasant.html">Mount Pleasant</a>
+                                            </li>
+                                            <li><a class="dropdown-item"
+                                                    href="attractions/location/north-charleston.html">North
+                                                    Charleston</a></li>
+                                            <li><a class="dropdown-item"
+                                                    href="attractions/location/charleston.html">Charleston</a></li>
+                                            <li><a class="dropdown-item"
+                                                    href="attractions/location/folly-beach.html">Folly Beach</a></li>
+                                            <li><a class="dropdown-item"
+                                                    href="attractions/location/myrtle-beach.html">Myrtle Beach</a></li>
+                                            <li><a class="dropdown-item"
+                                                    href="attractions/location/edisto-island.html">Edisto Island</a>
+                                            </li>
+                                            <li><a class="dropdown-item"
+                                                    href="attractions/location/north-myrtle-beach.html">North Myrtle
+                                                    Beach</a></li>
+
+                                        </ul>
+                                    </li>
+
+                                    <li class="nav-item"><a class="nav-link" href="contact-us.html"> Contact us </a>
+                                    </li>
+
+                                </ul>
+                                <ul class="social-bar">
+                                    <a href="#south-carolina-vacation-destinations" class="main-btn">Book Now</a>
+                                </ul>
+                            </div>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="video-banner">
+        <div class="video-sec">
+            <video id="mob" class="mob__video" src="uploads/uploads/video-65491475c39fa.mp4" loop="" muted=""
+                autoplay="" playsinline="" preload="none"> </video>
+            <button onclick="playVideo()" id="play"><i class="fa-solid fa-play"></i></button>
+            <button onclick="pauseVideo()" id="pause"><i class="fa-solid fa-pause"></i></button>
+            <div class="video-cont">
+                <h3>Start Your Journey </h3>
+                <div class="container">
+
+                    <div class="search-bar">
+                        <div class="container">
+                            <form method="get" action="https://www.royallstays.com/properties">
+                                <div class="row">
+                                    <div class="col-3 md-12 sm-12 select">
+                                        <select class="" title="Select Location" id="loc" name="location_id">
+                                            <option selected="selected" value="">Select Location</option>
+                                            <option value="16">Isle of Palms</option>
+                                            <option value="17">Surfside Beach</option>
+                                            <option value="20">Johns Island</option>
+                                            <option value="12">Mount Pleasant</option>
+                                            <option value="10">North Charleston</option>
+                                            <option value="14">Charleston</option>
+                                            <option value="15">Folly Beach</option>
+                                            <option value="11">Myrtle Beach</option>
+                                            <option value="13">Edisto Island</option>
+                                            <option value="9">North Myrtle Beach</option>
+                                        </select>
+                                        <i class="fa-solid fa-location-dot"></i>
+                                    </div>
+                                    <div class="col-3 md-12 sm-12">
+                                        <input required="" autocomplete="off" inputmode="none" id="txtFrom"
+                                            placeholder="Check in" title="Select Check In Dates" class="form-control"
+                                            name="start_date" type="text">
+                                        <i class="fa-solid fa-calendar-days"></i>
+                                    </div>
+                                    <div class="col-3 md-12 sm-12">
+                                        <input required="" autocomplete="off" inputmode="none" id="txtTo"
+                                            placeholder="Check Out" title="Select Check Out Dates"
+                                            class="form-control lst" name="end_date" type="text">
+                                        <i class="fa-solid fa-calendar-days"></i>
+                                    </div>
+                                    <div class="col-3 md-12 sm-12 guest">
+                                        <input type="text" name="Guests" readonly="" class="form-control gst"
+                                            id="show-target-data" placeholder="Guests" title="Select Guests">
+                                        <i class="fa-solid fa-users "></i>
+                                        <input type="hidden" value="0" name="adults" id="adults-data">
+                                        <input type="hidden" value="0" name="child" id="child-data">
+                                        <div class="adult-popup" id="guestsss">
+                                            <i class="fa fa-times close1"></i>
+                                            <div class="adult-box">
+                                                <p id="adults-data-show"><span>Adult</span> 18+</p>
+                                                <div class="adult-btn">
+                                                    <button class="button1" type="button"
+                                                        onclick="functiondec('#adults-data','#show-target-data','#child-data')"
+                                                        value="Decrement Value">-</button>
+                                                    <button class="button11 button1" type="button"
+                                                        onclick="functioninc('#adults-data','#show-target-data','#child-data')"
+                                                        value="Increment Value">+</button>
+                                                </div>
+                                            </div>
+                                            <div class="adult-box">
+                                                <p id="child-data-show"><span>Children</span> (0-17)</p>
+                                                <div class="adult-btn">
+                                                    <button class="button1" type="button"
+                                                        onclick="functiondec('#child-data','#show-target-data','#adults-data')"
+                                                        value="Decrement Value">-</button>
+                                                    <button class="button11 button1" type="button"
+                                                        onclick="functioninc('#child-data','#show-target-data','#adults-data')"
+                                                        value="Increment Value">+</button>
+                                                </div>
+                                            </div>
+                                            <button class="main-btn  close111" type="button" onclick="">Apply</button>
+                                        </div>
+                                    </div>
+                                    <div class="col-3 md-12 sm-12 srch-btn">
+                                        <button type="submit" class="main-btn ">Check Availability</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="scroll">
+                    <a href="#abt">
+                        <div class="chevron"></div>
+                        <div class="chevron"></div>
+                        <div class="chevron"></div><span class="text">Scroll down</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- about section start -->
+    <section class="about-us-home" id="abt">
+        <div class="container">
+            <div class="row">
+                <div class="col-6 abt-right">
+                    <div class="row abt-co-img">
+                        <div class="col-6 abt-co-img-left"><img src="uploads/cms/654e698220491.jpg" class="img-fluid"
+                                alt=""></div>
+                        <div class="col-6 abt-co-img-right"><img src="uploads/cms/654e698220084.jpg" class="img-fluid"
+                                alt=""></div>
+                    </div>
+                    <div class="bsns">
+                        <p>25+ years of Business</p>
+                    </div>
+                </div>
+                <div class="col-6 abt-left">
+                    <div class="head-sec">
+                        <p>About us</p>
+                    </div>
+                    <div class="abt-cont">
+                        <h2 data-aos="zoom-in-right" data-aos-duration="1500">Royall Stays</h2>
+
+                        <p>A family run luxury vacation company that owns and manages rental homes in Mount Pleasant,
+                            North Charleston, and the Greater Charleston Area. We are a team of professional hosts that
+                            provide guests with a 5-star experience, the very best local recommendations and bespoke
+                            services.</p>
+                    </div>
+                    <ul class="features">
+                        <h4>We're here because we're good at this</h4>
+                        <li><i class="fa-solid fa-arrow-right"></i> Save on Booking Fees</li>
+                        <li><i class="fa-solid fa-arrow-right"></i> Save on Additional Admin Fees</li>
+                        <li><i class="fa-solid fa-arrow-right"></i> Client Care</li>
+                        <li><i class="fa-solid fa-arrow-right"></i> Memories Start at the Same Place</li>
+                        <li><i class="fa-solid fa-arrow-right"></i> Relationship Building</li>
+                    </ul>
+                    <div class="pro"><a href="about-us.html" class="main-btn">View More +</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location section start -->
+    <section class="location-list" id="south-carolina-vacation-destinations">
+        <div class="container">
+            <div class="how-we-value-heading">
+                <h2>South Carolina Vacation Destinations</h2>
+                <h6>Trips, experiences, and places. All in one service.</h6>
+            </div>
+            <div class="location-card">
+                <div class="row">
+                    <div class="col-4 loc">
+                        <a href="properties/location/isle-of-palms.html">
+                            <div class="image-sec">
+                                <img src="uploads/locations/68940693812ae.jpg" class="img-fluid" alt="User">
+                                <div class="overlay"></div>
+                            </div>
+                            <div class="content-area">
+                                <h4>Isle of Palms</h4>
+                                <div class="btn">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-4 loc">
+                        <a href="properties/location/surfside-beach.html">
+                            <div class="image-sec">
+                                <img src="uploads/locations/68a8b8d66c1d9.jpg" class="img-fluid" alt="User">
+                                <div class="overlay"></div>
+                            </div>
+                            <div class="content-area">
+                                <h4>Surfside Beach</h4>
+                                <div class="btn">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-4 loc">
+                        <a href="properties/location/mount-pleasant.html">
+                            <div class="image-sec">
+                                <img src="uploads/locations/6553855284604.jpeg" class="img-fluid" alt="User">
+                                <div class="overlay"></div>
+                            </div>
+                            <div class="content-area">
+                                <h4>Mount Pleasant</h4>
+                                <div class="btn">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-4 loc">
+                        <a href="properties/location/north-charleston.html">
+                            <div class="image-sec">
+                                <img src="uploads/locations/65578110c1a87.jpeg" class="img-fluid" alt="User">
+                                <div class="overlay"></div>
+                            </div>
+                            <div class="content-area">
+                                <h4>North Charleston</h4>
+                                <div class="btn">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-4 loc">
+                        <a href="properties/location/charleston.html">
+                            <div class="image-sec">
+                                <img src="uploads/locations/6553862ec9e08.jpg" class="img-fluid" alt="User">
+                                <div class="overlay"></div>
+                            </div>
+                            <div class="content-area">
+                                <h4>Charleston</h4>
+                                <div class="btn">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="col-4 loc">
+                        <a href="properties/location/folly-beach.html">
+                            <div class="image-sec">
+                                <img src="uploads/locations/6577216f0609b.jpg" class="img-fluid" alt="User">
+                                <div class="overlay"></div>
+                            </div>
+                            <div class="content-area">
+                                <h4>Folly Beach</h4>
+                                <div class="btn">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="instagram">
+        <div class="how-we-value-heading">
+            <h2>Find us on Instagram</h2>
+        </div>
+        <script src="platform/platform.js" data-use-service-core="" defer=""></script>
+        <div class="elfsight-app-02b8b166-40a0-4c42-93b1-237a3726a1ea" data-elfsight-app-lazy=""></div>
+    </section>
+    <!-- Properties section start -->
+    <section class="home-list" style="display:none;">
+        <div class="container">
+            <div class="how-we-value-heading">
+                <span>New Offer</span>
+                <h2>Most Popular Tours</h2>
+                <h6>Trips, experiences, and places. All in one service.</h6>
+            </div>
+            <div class="row">
+                <div class="col-4 col-md-4 col-sm-12">
+                    <div class="pro-img">
+                        <a href="holy-city-charm---mins-to-dtwn---beach--shem-creek-62d9aeac3dce8b0031796dc8.html">
+                            <img src="production/original_673818129954157087_1453122003.jpg" class="img-fluid"
+                                alt="Front of House">
+                        </a>
+                        <h5><span>$ 599</span> / Night</h5>
+                        <div class="view"><a href="#"><i class="fa-solid fa-arrow-right"></i></a></div>
+                        <div class="featured">
+                            <span>House</span>
+                        </div>
+                    </div>
+                    <div class="pro-cont">
+                        <div class="rating"><span class="rating-count"><i class="fa-solid fa-star checked"></i><i
+                                    class="fa-solid fa-star checked"></i><i class="fa-solid fa-star checked"></i><i
+                                    class="fa-solid fa-star checked"></i><i class="fa-solid fa-star checked"></i></span>
+                        </div>
+                        <h3 class="title">
+                            <a href="holy-city-charm---mins-to-dtwn---beach--shem-creek-62d9aeac3dce8b0031796dc8.html">Holy
+                                City Charm - Mins to Dtwn - Beach, Shem Creek</a>
+                        </h3>
+                        <p class="adr"><i class="fa-solid fa-location-dot"></i>74 Vincent Drive, Mount Pleasant, South
+                            Carolina 29464, United States</p>
+                        <div class="amn">
+                            <ul class="first">
+                                <li>4 Bedrooms</li>
+                                <li>|</li>
+                                <li>3 Bathrooms</li>
+                            </ul>
+                            <ul class="last">
+                                <li>8 Guests</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 col-md-4 col-sm-12">
+                    <div class="pro-img">
+                        <a href="the-jade---park-circle--mins-to-dwtn-and-beaches-63e7a25deffc07002a87f9da.html">
+                            <img src="image/upload/v1676125769/production/62b9f0152c84390030b1cd90/h8lrq1trdtqo3adbs7yj.jpg"
+                                class="img-fluid" alt="Open Floor Plan with Seating for 10+">
+                        </a>
+                        <h5><span>$ 325</span> / Night</h5>
+                        <div class="view"><a href="#"><i class="fa-solid fa-arrow-right"></i></a></div>
+                        <div class="featured">
+                            <span>House</span>
+                        </div>
+                    </div>
+                    <div class="pro-cont">
+                        <div class="rating"><span class="rating-count"><i class="fa-solid fa-star checked"></i><i
+                                    class="fa-solid fa-star checked"></i><i class="fa-solid fa-star checked"></i><i
+                                    class="fa-solid fa-star checked"></i><i class="fa-solid fa-star checked"></i></span>
+                        </div>
+                        <h3 class="title">
+                            <a href="the-jade---park-circle--mins-to-dwtn-and-beaches-63e7a25deffc07002a87f9da.html">The
+                                Jade / Park Circle, Mins to Dwtn and Beaches</a>
+                        </h3>
+                        <p class="adr"><i class="fa-solid fa-location-dot"></i>5191 East Liberty Park Circle, North
+                            Charleston, SC 29405, USA</p>
+                        <div class="amn">
+                            <ul class="first">
+                                <li>4 Bedrooms</li>
+                                <li>|</li>
+                                <li>3 Bathrooms</li>
+                            </ul>
+                            <ul class="last">
+                                <li>8 Guests</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 col-md-4 col-sm-12">
+                    <div class="pro-img">
+                        <a href="the-jungle-house-63cdba321d239d0040d88130.html">
+                            <img src="image/upload/v1740864509/production/62b9f0152c84390030b1cd90/v3epvhcl3pgemisqg5pq.jpg"
+                                class="img-fluid" alt="Jungle House">
+                        </a>
+                        <h5><span>$ 480</span> / Night</h5>
+                        <div class="view"><a href="#"><i class="fa-solid fa-arrow-right"></i></a></div>
+                        <div class="featured">
+                            <span>House</span>
+                        </div>
+                    </div>
+                    <div class="pro-cont">
+                        <div class="rating"><span class="rating-count"><i class="fa-solid fa-star checked"></i><i
+                                    class="fa-solid fa-star checked"></i><i class="fa-solid fa-star checked"></i><i
+                                    class="fa-solid fa-star checked"></i><i class="fa-solid fa-star checked"></i></span>
+                        </div>
+                        <h3 class="title">
+                            <a href="the-jungle-house-63cdba321d239d0040d88130.html">Jungle House/ Pet Friendly/ Luxury
+                                New Edisto Home</a>
+                        </h3>
+                        <p class="adr"><i class="fa-solid fa-location-dot"></i>407 Jungle Rd, Edisto Island, SC 29438,
+                            USA</p>
+                        <div class="amn">
+                            <ul class="first">
+                                <li>4 Bedrooms</li>
+                                <li>|</li>
+                                <li>4 Bathrooms</li>
+                            </ul>
+                            <ul class="last">
+                                <li>10 Guests</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pro">
+                <a href="properties.html" class="main-btn">View More +</a>
+            </div>
+        </div>
+    </section>
+
+    <!--cta-start -->
+    <section class="business" style="background-image:url(uploads/cms/654a0f716e463.png)">
+        <div class="container">
+            <div class="row">
+                <div class="col-6">
+                    <div class="box">
+                        <h2>Incredible! Are you coming today?</h2>
+                        <p></p>
+                        <a href="contact-us.html" class="main-btn ">Let's Connect <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Testimonial section-->
+    <section class="testimonial">
+        <div class="container">
+            <div class="how-we-value-heading">
+                <h2>What our happy client says</h2>
+                <h6>Trips, experiences, and places. All in one service.</h6>
+            </div>
+            <div class="testy">
+                <div id="big" class="owl-carousel owl-theme">
+                    <div class="item">
+                        <div class="para">
+                            <p>This stay was absolutely wonderful. Alex was very kind and helpful throughout the entire
+                                stay, even asking how everything was going at one point. I’m very grateful to have had
+                                the chance to stay here. I will most definitely try to book here again. 10/10 😁</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Brianna</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>Alex was the best host ever! Responded within seconds anytime I had a question. Alex was
+                                super helpful and flexible, too! The unit is just a few steps from the beach! Amazing
+                                value for the price. I give my top recommendation for this spot!</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Melissa</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>This house was perfect for our girls trip. We could walk to several restaurants and bars.
+                                Shem Creek is less than 2 miles away and it was a pretty quick drive over the bridge to
+                                get to downtown and do some shopping. The backyard was expertly designed to maximize the
+                                space; it was cozy and the fire pit was awesome on the chillier nights. We had a great
+                                time.</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Meghann</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>Alex&#039;s home was lovely and so well appointed. The outdoor space was perfect with
+                                great spaces and party lights. The lot is so spacious and there is wonderful parking.
+                                The kitchen had all we needed and the games provided were a real plus! The bathrooms
+                                were nice with rain showers and hand held. Although we didn&#039;t need it, the
+                                handicapped room was a thoughtful. Alex was ver attentive checking with us daily to make
+                                sure we had all we needed. The checkout process did not require us do anything - no
+                                laundry - no nothing. It made our vacation a true vacation. We hope to come back and
+                                stay in the exact same location. Thanks Alex.</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Martha</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>Perfect for our weekend stay! Place was clean and well furnished. The patio area was cute
+                                and well lit. Kitchen could use some updated cookware but what is there is usable.
+                                Location was convenient to Charleston and the beaches. We enjoyed our visit and would
+                                definitely recommend this house!</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Holly</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>First, we would like to say THANK YOU to Alex who is a true SUPERHOST and very kind. We
+                                had a rough start with another AirBNB and finding his place last minute saved our trip.
+                                Alex insists you don&#039;t lift a finger, but simply relax and enjoy. He fixed a light
+                                that went out immediately, provided one one-on-one recommendations, and is just a nice
+                                guy, who is a great fit for this industry. The previous host should take a pagre from
+                                Ales&#039;s book of Air BNB&#039;s!</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Sabrina</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>Great Location! Close to downtown Charleston and the beaches, yet in a peaceful
+                                neighborhood. Best coffee shop in town just a half a block away. Lots of outdoor space,
+                                including big new deck and firepit.</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Joe</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>We had a great stay at Alex&#039;s! The home is AMAZING!! Everything was clean and
+                                comfortable! The neighborhood was the perfect location to get around the islands and
+                                Charleston! We couldn&#039;t have picked a better spot. We will definitely be back!</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Krista</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>We loved this Airbnb during our stay. Very spacious, and a close drive to the beach and
+                                downtown Charleston. Had lots of amenities and was very clean. Alex was friendly and
+                                responded very quickly when I had any questions. Would definitely stay here again!</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Jamie</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>Absolutely loved staying here!! Me and five of my friends slept here comfortably!! The
+                                house is beautiful and so clean!! There were plenty of towels and amenities for
+                                everyone. Beautiful area and the screen in porch was so relaxing to sit at after a long
+                                day of sightseeing! My sister and I have already discussed on when we come back to
+                                Charleston to stay here again! Highly recommend!!</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Haley</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>Alex was responsive, friendly and accommodating right from the get go! The house looked
+                                EXACTLY like the photos in the listing. The beds were super comfortable. There were five
+                                of us for a bachelorette party and we all agree we need to come back for another
+                                vacation ASAP!</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Kelli</h6>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="para">
+                            <p>Excellent location in a great neighborhood walkable to many restaurants, shops and bars.
+                                The house was fantastic with plenty of room for a crowd and the back yard and deck were
+                                a great place to hang out. The host was so easy to work with as well! Would definitely
+                                stay here again!</p>
+                        </div>
+                        <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i></div>
+                        <div class="test-cont">
+                            <h6>Betsy</h6>
+                        </div>
+                    </div>
+                </div>
+                <div id="thumbs" class="owl-carousel owl-theme">
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b50c59c9e8.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b509d37b95.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b5073c6e43.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b50592dc85.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b504298728.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b4f4d6682c.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b4f2d39714.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b4f0158bf2.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b4ee066f19.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b4e849ba8f.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b4e6280454.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="user-icon">
+                            <img src="uploads/testimonials/655b4e4097ec0.jpg" class="img-fluid" alt="User">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Attractions section start -->
+    <section class="how-we-value-wrapp">
+        <div class="container">
+            <div class="how-we-value-heading">
+                <h2>Explore Attractions</h2>
+                <h6>Nearby Things To do.</h6>
+            </div>
+
+            <div class="location-card container py-5">
+                <div class="row g-4" id="explore-attraction">
+
+                    <!-- 🔁 Add more cards as needed following the same structure -->
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery start -->
+    <section class="gallery-section">
+        <div class="container-fluid">
+            <div class="owl-carousel inner-gallery" id="testimonial-home">
+                <div class="item">
+                    <a href="uploads/galleries/65545ef872923.jpg" title="" data-fancybox="gallery">
+                        <img src="uploads/galleries/65545ef872923.jpg" class="img-fluid" title="" alt="">
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="uploads/galleries/65545eff29fe2.jpg" title="" data-fancybox="gallery">
+                        <img src="uploads/galleries/65545eff29fe2.jpg" class="img-fluid" title="" alt="">
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="uploads/galleries/65545f0325464.jpg" title="" data-fancybox="gallery">
+                        <img src="uploads/galleries/65545f0325464.jpg" class="img-fluid" title="" alt="">
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="uploads/galleries/65545f08139aa.jpg" title="" data-fancybox="gallery">
+                        <img src="uploads/galleries/65545f08139aa.jpg" class="img-fluid" title="" alt="">
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="uploads/galleries/65545f0c2b73b.jpg" title="" data-fancybox="gallery">
+                        <img src="uploads/galleries/65545f0c2b73b.jpg" class="img-fluid" title="" alt="">
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="uploads/galleries/65545f13ec79f.jpg" title="" data-fancybox="gallery">
+                        <img src="uploads/galleries/65545f13ec79f.jpg" class="img-fluid" title="" alt="">
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="uploads/galleries/65545f1f45f90.jpg" title="" data-fancybox="gallery">
+                        <img src="uploads/galleries/65545f1f45f90.jpg" class="img-fluid" title="" alt="">
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="uploads/galleries/657723271f2ac.jpg" title="80 Vincent" data-fancybox="gallery">
+                        <img src="uploads/galleries/657723271f2ac.jpg" class="img-fluid" title="80 Vincent"
+                            alt="80 Vincent">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer_bg">
+            <div class="gradient_over"></div>
+            <div class="bg-image"></div>
+        </div>
+        <div class="container">
+            <div class="row upper-footer">
+                <div class="col-3 md-3 sm-12 left">
+                    <div class="logo-area">
+                        <a href="index.html" class="footer-logo">
+                            <img src="uploads/uploads/logo-653a7779213b5.png" alt="Logo" class="img-fluid">
+                        </a>
+                        <div class="abt-cont">
+                            <p>A family run luxury vacation company that owns and manages rental homes in Charleston,
+                                Myrtle Beach and Edisto island. We are a team of professional hosts that provide guests
+                                with a 5-star experience, the very best local recommendations and bespoke services.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3 md-3 sm-12 center-left">
+                    <div class="link-area">
+                        <h4>Quick Links</h4>
+                        <ul class="footer_link">
+                            <li><a href="index.html"><i class="flaticon-right-chevron"></i> Home</a></li>
+                            <li><a href="about-us.html"><i class="flaticon-right-chevron"></i> About us</a></li>
+                            <li><a href="properties.html"><i class="flaticon-right-chevron"></i> Vacation Rentals</a>
+                            </li>
+                            <li><a href="attractions.html"><i class="flaticon-right-chevron"></i> Attractions</a></li>
+                            <li><a href="contact-us.html"><i class="flaticon-right-chevron"></i> Contact us</a></li>
+
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-3 md-3 sm-12 center-right">
+                    <div class="link-area">
+                        <h4>Contact</h4>
+                        <ul class="footer_link">
+                            <li>Royall Stays LLC<br>
+                                2015 Cosgrove Ave.<br>
+                                North Charleston, SC 29405</li>
+                            <li>Call Us: <a href="tel:(843) 882-9224">(843) 882-9224</a></li>
+                            <li>E-mail: <a
+                                    href="/cdn-cgi/l/email-protection#3c55525a537c4e53455d50504f485d454f125f5351"><span
+                                        class="__cf_email__"
+                                        data-cfemail="70191e161f30021f09111c1c03041109035e131f1d">[email&#160;protected]</span></a>
+                            </li>
+                        </ul>
+                        <div class="social">
+                            <a href="#" target="_BLANK"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="https://www.instagram.com/royallstays/" target="_BLANK"><i
+                                    class="fa-brands fa-instagram"></i></a>
+                            <a href="https://www.facebook.com/" target="_BLANK"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" target="_BLANK"><svg xmlns="http://www.w3.org/2000/svg" height="20" width="20"
+                                    viewbox="0 0 512 512"><!--!Font Awesome Free 6.5.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2023 Fonticons, Inc.-->
+                                    <path
+                                        d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z">
+                                    </path>
+                                </svg></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-3 md-3 sm-12 right">
+                    <div class="newsletter">
+                        <h4>Newsletter</h4>
+                        <p>Join the mailing list</p>
+                        <form method="POST" action="" accept-charset="UTF-8" class="newsletter-data newsLetterForm">
+                            <div class="news-gorm-group">
+                                <input type="email" name="email" required="" placeholder="Your Email..">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <button type="submit">Submit</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6 md-12 sm-12 left">
+                        <p>Copyright &copy; 2025 All Rights Reserved</p>
+                    </div>
+                    <div class="col-6 md-12 sm-12 right">
+                        <p>Designed & Developed by <a href="#" target="_blank"><img src=""></a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- ✅ Popper.js (required before Bootstrap) -->
+    <script src="https://unpkg.com/@popperjs/core@2"></script>
+
+    <!-- ✅ Bootstrap 5 Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="front/assets/jquery/jquery-3.7.0.min.js"></script>
+    <script src="front/assets/bootstrap-5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="front/assets/jquery-ui/jquery-ui.min.js"></script>
+    <script src="front/js/main.js"></script>
+    <script src="toastr/toastr.js"></script>
+    <script>
+        $(document).ready(function () {
+        });
+        $('#reload').click(function () { $.ajax({ type: 'GET', url: "https://www.royallstays.com/reload-captcha", success: function (data) { $(".captcha span").html(data.captcha); } }); });
+        $(document).ready(function () {
+            $("#menu-toggle1").click(function () {
+                $("#tag1").css("transform", "translateX(0em)");
+            });
+            $("#close-menu1").click(function () {
+                $("#tag1").css("transform", "translateX(-47em)");
+            });
+        });
+    </script><button type="button" class="btn modal-btn" id="gaurav-data-ram" data-bs-toggle="modal"
+        data-bs-target="#model-form">
+        <i class="fa-regular fa-envelope"></i>
+    </button>
+    <div class="modal form-modal" id="model-form" aria-modal="true" role="dialog"
+        style="display: none; padding-left: 0px;">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-6 cont-left">
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                            <form action="">
+                                <h2>Sign up to the Newsletter!</h2>
+                                <div class="indicates-required"><span class="asterisk">*</span> indicates required</div>
+                                <div class="form-floating">
+                                    <input class="form-control" type="text" name="name" id="name"
+                                        placeholder="Enter Name" title="Enter Name">
+                                    <label for="name">Name</label>
+                                </div>
+                                <div class="form-floating">
+                                    <input class="form-control" type="tel" name="phone" id="name"
+                                        placeholder="Enter Number" title="Enter Number">
+                                    <label for="name">Phone</label>
+                                </div>
+                                <div class="form-floating">
+                                    <input class="form-control" type="email" name="phone" required="required" id="name"
+                                        placeholder="Enter Email" title="Enter Email">
+                                    <label for="name">Email *</label>
+                                </div>
+                                <button class="main-btn" type="submit">Sign Up</button>
+                            </form>
+                        </div>
+                        <div class="col-6 img-right">
+                            <img src="front/images/newsletter.webp" class="img-fluid" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal fade" id="myModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+        <div class="modal-dialog modal-xl" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="popup-section">
+                        <div class="popup-content">
+                            <div class="pop-head ">
+                                <div class="pop-logo d-flex justify-content-center">
+                                    <img src="uploads/uploads/logo-653a7779207c4.png" class="img-fluid" alt="">
+                                    <h2>Royall Stays</h2>
+                                </div>
+                                <p>By Using this website, you agree to the following Terms Of Use and Privacy Policy.
+                                </p>
+                            </div>
+                            <div class="privacy-pdf">
+                                <div class="pdf-info">
+                                    <div class="pdf-content">
+                                        <div>
+                                            <h2 style="text-align: center;"><a name="ROYALL_STAYS"></a><strong>ROYALL
+                                                    STAYS</strong></h2>
+
+                                            <h2 style="text-align: center;"><a name="TERMS_OF_USE"></a><strong>TERMS OF
+                                                    USE</strong></h2>
+
+                                            <p><strong>Last updated September 24, 2024</strong></p>
+
+                                            <p>By accessing, simply visiting, or using this site (the
+                                                <strong>&ldquo;Platform&rdquo;</strong>), whether via desktop, mobile
+                                                device, application, or any other device, you (&ldquo;you&rdquo;) agree
+                                                to comply with and be bound by these Terms of Use (these<strong>
+                                                    &ldquo;TOU&rdquo;</strong>). These TOU apply to your access to, and
+                                                use of, the services of ROYALL STAYS, LLC (collectively,
+                                                <strong>&ldquo;Company&rdquo;,</strong> <strong>&ldquo;us&rdquo;,
+                                                    &ldquo;our&rdquo; </strong>or<strong> &ldquo;we&rdquo;)</strong>,
+                                                including without limitation the websites and/or applications available
+                                                at https://royallstays.com or that link to the Platform (together with
+                                                the Platform and all content contained therein, the<strong>
+                                                    &ldquo;Services&rdquo;).</strong> These TOU incorporate by reference
+                                                the Privacy Policy, the State-Specific Privacy Policy and any other
+                                                applicable Company policy referenced herein (collectively, these<strong>
+                                                    &ldquo;Terms&rdquo;). </strong>These Terms constitute a legally
+                                                binding agreement between you and Company, and you should read them
+                                                carefully. <strong>Neither these Terms nor the use of the Services form
+                                                    a rental contract between you and Company. These Terms do not
+                                                    contain the rules and terms which may apply to the booking or use of
+                                                    the Accommodations.</strong>
+                                            </p>
+
+                                            <h5><strong>By using the Services, you agree you have read these Terms in
+                                                    their entirety, and understand, and fully accept the Terms. IF YOU
+                                                    DO NOT AGREE TO BE BOUND BY THESE TERMS, YOU ARE NOT AUTHORIZED TO
+                                                    ACCESS OR USE OUR SERVICES AND MUST PROMPTLY EXIT THE
+                                                    SERVICES.</strong></h5>
+
+                                            <ol>
+                                                <li><strong>OVERVIEW OF THE SERVICES</strong></li>
+                                            </ol>
+
+                                            <p>The Services enable users to search for and book short- and long-term
+                                                rental accommodations (the<strong> &ldquo;Accommodations&rdquo;).
+                                                </strong>Use of the Services is void where prohibited. By using the
+                                                Services, including, without limitation, booking Accommodations you
+                                                represent and warrant that you have the right, authority, and capacity
+                                                to enter into, and abide by, these Terms. If you are accessing the
+                                                Services using someone else&rsquo;s user information (proxy access), you
+                                                agree to be bound by these Terms. If you are using the Services on
+                                                behalf of any entity, you represent and warrant that you are authorized
+                                                to accept the Terms on such entity&rsquo;s behalf. You are not
+                                                authorized to use the Services unless you are at least eighteen (18)
+                                                years of age and able to enter into legally binding contracts. We do not
+                                                knowingly collect the information of anyone under the age of eighteen
+                                                (18) years of age.</p>
+
+                                            <p>You acknowledge and agree that any and all information available through
+                                                the Services, including without limitation, any scripts, e-mail
+                                                templates, recommendations, guides, checklists, processes and
+                                                procedures, contracts, digital content, and media, are for promotional
+                                                or information purposes only and are not to be relied upon as a
+                                                professional opinion or does not constitute legal advice whatsoever. All
+                                                content mentioned does not constitute professional advice and is not
+                                                guaranteed to be accurate, complete, reliable, current, or error-free.
+                                            </p>
+
+                                            <p>The Services or the information contained within the Services may be
+                                                revised, changed, or updated periodically without notice. The Services
+                                                may not always be available due to system maintenance, backups, or
+                                                failures.</p>
+
+                                            <p>Accommodations:</p>
+
+                                            <p>Please refer to each Accommodation&#39;s respective website for specific
+                                                details, including, without limitation, refunds or cancellations, as
+                                                Company is not responsible for these matters. Once Accommodations are
+                                                booked through the Services, the cancellation policy applicable to that
+                                                booking cannot be altered or modified by Company. The host of each
+                                                Accommodation (the<strong> &ldquo;Host&rdquo;)</strong> is solely
+                                                responsible for determining and selecting the cancellation policy
+                                                applicable to their Accommodation. Hosts may choose from the</p>
+                                        </div>
+
+                                        <div>
+                                            <p>following cancellation policy options: (i) Flexible; (ii) Moderate; (iii)
+                                                Strict; and (iv) Very Strict. The specific cancellation policy
+                                                applicable to your booking will be clearly stated during the booking
+                                                process. You acknowledge and agree that Company is not responsible for
+                                                the enforcement or application of any Host&rsquo;s cancellation policy
+                                                and/or for any disputes regarding the Accommodation.</p>
+
+                                            <p>All prices for Accommodations listed on the Services are displayed in USD
+                                                and are subject to applicable taxes and fees unless otherwise stated. We
+                                                strive to ensure that all pricing information is accurate but cannot
+                                                guarantee error-free pricing. In the event of a pricing error, we
+                                                reserve the right to cancel any bookings made at the incorrect price.
+                                                Prices for Accommodations are subject to change at any time without
+                                                notice, and such changes will be effective immediately upon posting on
+                                                the Services. We reserve the right to modify, discontinue, or remove any
+                                                Accommodation offered on the Services at any time without prior notice,
+                                                including, without limitation changes to descriptions, specifications,
+                                                cancelation policy, and availability. Users are responsible for
+                                                regularly reviewing any pricing updates and continued use of the
+                                                Services after any changes constitutes acceptance of those changes.</p>
+
+                                            <ol start="2">
+                                                <li><strong>LICENSE TO ACCESS AND USE SERVICES; USER CONTENT; USER
+                                                        INFORMATION</strong></li>
+                                            </ol>
+
+                                            <p>Subject to these Terms, Company hereby grants you a limited,
+                                                non-exclusive, non-transferable, revocable license to access and use the
+                                                Services in accordance with these Terms, applicable laws, and the rules,
+                                                policies and procedures that we provide for the Services. This license
+                                                may not be shared, transferred, or sublicensed to any other party.</p>
+
+                                            <p>The Services may contain areas in which you may post content and
+                                                information <strong>(&ldquo;User Content&rdquo;), </strong>including
+                                                without limitation testimonials, and may include other interactive areas
+                                                or services in which you or third parties may create, post, modify, or
+                                                store information, content, materials, or other items on the Services.
+                                                You grant Company and its partners and affiliates a nonexclusive,
+                                                royalty-free, perpetual, irrevocable and fully assignable, transferable,
+                                                and sublicensable right to use, reproduce, modify, adapt, publish,
+                                                translate, create derivative works from, distribute, perform, and
+                                                display User Content throughout the world in any media whether now known
+                                                or hereinafter created. You also grant Company and its partners,
+                                                affiliates, assignees and sublicensees the right to use the name that
+                                                you submit in connection with such User Content. <strong>Company grants
+                                                    you the right to revoke the rights to your User Content granted in
+                                                    this Section&mdash;in which case, except as otherwise agreed upon in
+                                                    these Terms, Company will no longer use your User Content. To revoke
+                                                    the User Content rights granted to Company under this Section,
+                                                    please email Company at <info@royallstays.com>, with
+                                                        &ldquo;Revocation of User Content Rights&rdquo; in the subject
+                                                        line.</info@royallstays.com></strong></p>
+
+                                            <p>In order to process payment for the Accommodations, you agree to use any
+                                                third-party service provider, including, without limitation, Stripe, to
+                                                process your payment. You agree to abide by and be subject to the terms,
+                                                conditions, and privacy policies of any and all third-party providers
+                                                selected, in our sole discretion, in furtherance of providing the
+                                                Services, including, without limitation, to process your payment or
+                                                assist in aggregating Registrant Information. We are not responsible for
+                                                content on any third-party provider&rsquo;s platform or on any other
+                                                site outside of the Platform.</p>
+
+                                            <p>If you submit, upload, post, or transmit any personal information,
+                                                consent forms, agreements, requests, comments, ideas, suggestions,
+                                                information, files, videos, images, or other materials to us or our
+                                                Services <strong>(&ldquo;User Information&rdquo;),</strong> you agree
+                                                not to provide any User Information or User Content that (a) is false,
+                                                inaccurate, defamatory, abusive, libelous, unlawful, obscene,
+                                                threatening, harassing, fraudulent, pornographic, or harmful, or that
+                                                could encourage criminal or unethical behavior, (b) violates or
+                                                infringes the privacy, copyright, trademark, trade dress, trade secrets,
+                                                or intellectual property rights of any person or entity, or (c) contains
+                                                or transmits a virus or any other harmful component. You agree not to
+                                                contact other Services users through unsolicited e-mail, telephone
+                                                calls, mailings, or any other method of communication.</p>
+                                        </div>
+
+                                        <div>
+                                            <p>You represent and warrant to Company that you have the legal right and
+                                                authorization to provide all User Information to Company for use as set
+                                                forth herein and required by Company.</p>
+
+                                            <ol start="3">
+                                                <li><strong>YOUR REGISTRATION</strong></li>
+                                            </ol>
+
+                                            <p>Registration with the Services is currently free; however, we reserve the
+                                                right to impose registration fees in the future. You agree to: (a)
+                                                provide true, accurate, current, and complete contact information, which
+                                                may include, but is not limited to, your name, phone number, and email
+                                                address, when using the Services <strong>(&ldquo;Registration
+                                                    Information&rdquo;),</strong> including without limitation, for
+                                                communication purposes, and (b) maintain and promptly update the
+                                                Registration Information to keep it true, accurate, current, and
+                                                complete. Registration Information is maintained in accordance with our
+                                                Privacy Policy. If you provide any information that is untrue,
+                                                inaccurate, not current, or incomplete, or we have reasonable grounds to
+                                                suspect that such information is untrue, inaccurate, not current, or
+                                                incomplete, we may suspend or terminate your access and/or use of the
+                                                Services. Participation in the Services is voluntary. Company reserves
+                                                the right, in its sole discretion, to terminate your access to all or
+                                                part of the Services, with or without cause, and with or without notice.
+                                                All of the Registration Information may be lost for good once your
+                                                access or registration has been terminated (for whatever reason) and we
+                                                will not be liable to you for any loss of information. However, we do
+                                                not guarantee that any User Content will be deleted from the Services
+                                                upon termination of your registration.</p>
+
+                                            <ol start="4">
+                                                <li><strong>SECURITY; ACCESS TO SERVICES; PASSWORDS</strong></li>
+                                            </ol>
+
+                                            <p>As a Services user, you agree not to share or disclose your Registration
+                                                Information to any third party. You agree that you are fully responsible
+                                                for all activity or usage occurring under or in connection with your
+                                                Registration Information.</p>
+
+                                            <p>Company has implemented reasonable and appropriate security measures
+                                                designed to protect the information maintained on the Services. When
+                                                using the Services, information will be transmitted over an internet
+                                                medium that is beyond the control of Company. You are responsible for
+                                                using appropriate technical safeguards to secure your devices used to
+                                                access the Services, such as up-to-date software and virus protection.
+                                                You are responsible for your devices used to access the Services.</p>
+
+                                            <p>Company shall make all commercially reasonable efforts to maintain the
+                                                availability of the Services. Company will not be responsible for any
+                                                damage or losses related to any system errors or interruptions affecting
+                                                the Services. You accept that the Services could become unavailable
+                                                unexpectedly as a result of circumstances beyond the Company&rsquo;s
+                                                control or routine maintenance. Moreover, the Services may be terminated
+                                                at any time for any reason without advance notice. All decisions by
+                                                Company regarding the Services are final.</p>
+
+                                            <p>You are prohibited from violating or attempting to violate the security
+                                                of the Services, including, without limitation, (a) accessing data not
+                                                intended for such user or logging onto a server or an account which the
+                                                user is not authorized to access; or (b) attempting to probe, scan, or
+                                                test the vulnerability of a system or network or to breach security or
+                                                authentication measures without proper authorization; or (c) accessing
+                                                or using the Services or any portion thereof without authorization, in
+                                                violation of these Terms, or in violation of applicable law. You must
+                                                comply with all applicable laws while using the Services. We encourage
+                                                you to report any misconduct or suspicious activities to us.</p>
+
+                                            <p>You agree not to, and will not assist, encourage, or enable others to,
+                                                use the Services to: (i) violate these Terms or any of Company&rsquo;s
+                                                or its licensors&rsquo; rights or use the Services, the Content (as
+                                                defined below) to violate the rights of any third party, such as
+                                                copyright or trademark right, or in any way that harms Company&rsquo;s
+                                                business, Company&rsquo;s service providers, licensors, representatives
+                                                or any other user, or breaches any policy or notice on the Services;
+                                                (ii) copy, modify, adapt, translate, reproduce, distribute, display, or
+                                                provider access to any portion of the Services, the Content; (iii)
+                                                create derivative works from, adaptations</p>
+                                        </div>
+
+                                        <div>
+                                            <p>of, decompile, disassemble, reverse engineer or in any way exploit, in
+                                                whole or in part, except as expressly authorized by the applicable
+                                                rights holder, any portion of the Services, the Content; (iv) modify,
+                                                reproduce, distribute, create derivative works or adaptations of,
+                                                publicly display, perform or in any way exploit any of the Content in
+                                                whole or in part, except as expressly authorized by the applicable
+                                                rights holder; (v) remove any copyright, trademark or other proprietary
+                                                rights notices contained in or on the Services or in or on any Content;
+                                                (vi) harvest or collect e-mail addresses or other contact information of
+                                                other users from the Services by electronic or other means; (vii) use
+                                                the Services in any unlawful manner or in any other manner that could
+                                                damage, disable, overburden or impair the Services; (viii) upload to or
+                                                distribute through this Services any binary code, macros or other
+                                                executable code, or any file that contains any viruses, Trojan horses or
+                                                other components designed to commandeer, limit or harm the functionality
+                                                of a computer; (ix) attempt to gain unauthorized access to any parts of
+                                                the Services or any user accounts, or any of the Services&rsquo;
+                                                computer systems or networks; (x) use automated queries or scripts
+                                                (including, without limitation, by screen or database scraping, spiders,
+                                                robots, crawlers or any other automated activity with the purpose of
+                                                obtaining information from the Services and/or the Content) without
+                                                Company&rsquo;s prior express written permission;</p>
+
+                                            <p>(xi) impersonate any person or entity, or falsely state or otherwise
+                                                misrepresent yourself, your age or your affiliation with any person or
+                                                entity (including Company); (xii) solicit passwords or personally
+                                                identifying information for commercial or unlawful purposes from anyone;
+                                                (xiii) intimidate or harass another; (xiv) assist, encourage or enable
+                                                others to do any of the preceding prohibited activities; and/or (xv)
+                                                violate any applicable law.</p>
+
+                                            <p>You may not use any scraper, crawler, spider, robot or other automated
+                                                means of any kind to access or copy data on the Services, deep-link to
+                                                any feature or Content on the Services, bypass our robot exclusion
+                                                headers or other measures we may use to prevent or restrict access to
+                                                the Services.</p>
+
+                                            <p>Violations of system or network security may result in civil or criminal
+                                                liability. Company will investigate occurrences that may involve such
+                                                violations and may involve, and cooperate with, law enforcement
+                                                authorities in prosecuting users who are involved in such violations.
+                                                You agree not to use any device, software, or routine to interfere or
+                                                attempt to interfere with the proper working order or manner of the
+                                                Services or any activity being conducted on the Services.</p>
+
+                                            <p>You agree to defend, indemnify, and hold Company harmless from and
+                                                against all third party claims, damages, and expenses (including without
+                                                limitation reasonable attorneys&rsquo; fees) against or incurred by
+                                                arising out of your breach of these Terms or violation of applicable
+                                                law, your use or access of the Services, or access by anyone accessing
+                                                the Services using your credentials and/or Registration Information.</p>
+
+                                            <ol start="5">
+                                                <li><strong>CONSENT TO RECEIVE CALLS AND TEXT MESSAGES</strong></li>
+                                            </ol>
+
+                                            <p>By providing your mobile number, you are agreeing to be contacted by or
+                                                on behalf of Company at the mobile number you have provided, including
+                                                calls and text messages, to receive informational, product, or service
+                                                related (e.g., reminders) messages and communications relating to the
+                                                Services or your services with Company. Message and data rates may
+                                                apply.</p>
+
+                                            <p>Personal information you supply to us will be processed in accordance
+                                                with our Privacy Policy<a href="royallstays-privacy-policy.html">.</a>
+                                            </p>
+
+                                            <p>Please note that by withdrawing your consent, some, or all, of the
+                                                functions provided by the Services may no longer be available to you.
+                                                Keep in mind that if you stop receiving text messages from us you may
+                                                not receive important and helpful information and reminders about your
+                                                services. To withdraw your consent, please visit our Privacy Policy for
+                                                instructions.</p>
+
+                                            <p>Company is committed to being compliant with the Controlling the Assault
+                                                of Non-Solicited Pornography and Marketing Act <strong>(&ldquo;CAN-SPAM
+                                                    Act&rdquo;)</strong> and the Telephone Consumer Protection
+                                                Act<strong> (&ldquo;TCPA&rdquo;)</strong>. E-mails, newsletters, and
+                                                text messages received from us are intended to fully comply with the
+                                                <strong>CAN-SPAM ACT</strong>
+                                            </p>
+                                        </div>
+
+                                        <div>
+                                            <p>and the TCPA. In the event you receive an e-mail or text message from us
+                                                which you do not believe is fully compliant with the CAN-SPAM Act or the
+                                                TCPA, please contact us at the address provided below in <strong>CONTACT
+                                                    US.</strong></p>
+
+                                            <ol start="6">
+                                                <li><strong>ELECTRONIC COMMUNICATIONS</strong></li>
+                                            </ol>
+
+                                            <p>When you use the Services, or send e-mails, messages, and other
+                                                communications from your computer or mobile device to us, you are
+                                                communicating with us electronically. You consent to receive
+                                                communications from us electronically. You agree that (a) all agreements
+                                                and consents can be signed electronically and (b) all notices,
+                                                disclosures, and other communications that we provide to you
+                                                electronically satisfy any legal requirement that such notices and other
+                                                communications be in writing. Company may contact you by telephone,
+                                                mail, or e-mail to verify your information. Company may request further
+                                                information from you, and you agree to provide such further information
+                                                to ensure that you have not fraudulently used the Services. If you do
+                                                not provide this information in the manner requested within fourteen
+                                                (14) days of the request, we reserve the right to suspend, discontinue,
+                                                or deny your access to and use of the Services until you provide the
+                                                information to us as requested.</p>
+
+                                            <ol start="7">
+                                                <li><strong>SECURE MESSAGING AND E-MAIL PRIVACY</strong></li>
+                                            </ol>
+
+                                            <p>The Services allow you to send and receive secure electronic messages
+                                                with Company representatives who are active on or within the Services.
+                                                Users acknowledge and agree that using online information services,
+                                                including the Services, comes with inherent risks to privacy and
+                                                information security.</p>
+
+                                            <p>You should be aware that Company may communicate with you via e-mail.
+                                                This means that any person with access to your e-mail may be able to see
+                                                your communications with Company. This could include members of your
+                                                family or anyone else that can access your e-mail account. You should
+                                                take this into account when providing an e-mail address or using the
+                                                Services. If you send us an e-mail communication, it may be shared with
+                                                the Company&rsquo;s personnel when it is necessary or appropriate.</p>
+
+                                            <ol start="8">
+                                                <li><strong>RESPONSE TO ELECTRONIC COMMUNICATIONS</strong></li>
+                                            </ol>
+
+                                            <p>Company will use its best efforts to provide a response to electronic
+                                                inquiries in a timely manner. However, delays may occur based upon
+                                                message volume, availability of staff, the complexity of the
+                                                user&rsquo;s condition, or technology disruptions. Therefore, Company
+                                                cannot guarantee that messages will be responded to, so you should allow
+                                                at least three (3) business days for a response. We are only able to
+                                                respond to user communications based on the information provided by the
+                                                user. If there is insufficient information provided, we may not be
+                                                unable to provide a reliable or accurate response.</p>
+
+                                            <ol start="9">
+                                                <li><strong>OWNERSHIP OF CONTENT</strong></li>
+                                            </ol>
+
+                                            <p>The Services contains confidential and proprietary information,
+                                                materials, data, databases, contents, processes, methodologies,
+                                                know-how, software, text, displays, images, video, audio, trademarks,
+                                                logos, service marks, features and functionality, and the design,
+                                                selection and arrangement thereof, are owned by Company, its licensors
+                                                or other providers of such material and are protected by United States
+                                                and international copyright, trademark, patent, trade dress, trade
+                                                secret and other intellectual property or proprietary rights laws
+                                                (collectively, the <strong>&ldquo;Content&rdquo;).</strong></p>
+
+                                            <p>These Terms permit you to singly access the Content solely for your
+                                                internal business or personal use, provided, however, that you do not
+                                                reproduce, distribute, modify, create derivative works of, publicly
+                                                display, publicly perform, republish, sell, license or sub-license,
+                                                frame or utilize any framing techniques to enclose, or deep link, any of
+                                                the material or information provided through the Services, including but
+                                                not limited to Content, or delete or alter any copyright, trademark or
+                                                other proprietary rights notices from any Content, except: (a) with
+                                                Company&rsquo;s explicit written permission; (b) your computer may
+                                                temporarily store copies of such materials in RAM incidental to your
+                                                accessing and viewing those materials; and (c) you may store files that
+                                                are automatically cached by your web browser for display enhancement
+                                                purposes.</p>
+                                        </div>
+
+                                        <div>
+                                            <p>If you print, copy, modify, download or otherwise use or provide any
+                                                other person with access to any part of the Services in breach of the
+                                                Terms, your right to use the Services will cease immediately and you
+                                                must, at our option, return or destroy any copies of the materials you
+                                                have made. No right, title, or interest in or to the Services or any
+                                                content on the Services is transferred to you, and all rights not
+                                                expressly granted are reserved by Company. Any use of the Services not
+                                                expressly permitted by these Terms is a breach of these Terms and may
+                                                violate copyright, trademark, and other laws.</p>
+
+                                            <ol start="10">
+                                                <li><strong>INDEMNIFICATION</strong></li>
+                                            </ol>
+
+                                            <p>You agree to indemnify, defend, and hold harmless Company, its
+                                                affiliates, officers, directors, employees, third party licensors,
+                                                contractors, and agents (the <strong>&ldquo;Indemnitees&rdquo;)
+                                                </strong>from and against all claims, losses, expenses, damages, and
+                                                costs, including, without limitation, lost wages, revenue, or business
+                                                and reasonable attorneys&rsquo; fees, expert fees, and court costs,
+                                                against or incurred by the Indemnitees arising directly or indirectly
+                                                out of or in connection with: (i) your use or misuse of the Services or
+                                                any of its Content; (ii) your User Content; (iii) your breach of these
+                                                Terms; (iv) your noncompliance with applicable law; (v) any unauthorized
+                                                access to the Services by a party using your credentials; or (vii) your
+                                                violation of any rights of any third party.</p>
+
+                                            <ol start="11">
+                                                <li><strong>DISCLAIMER OF WARRANTIES</strong></li>
+                                            </ol>
+
+                                            <p>THE SERVICES AND CONTENT, INCLUDING ANY INFORMATION, ACCOMMODATIONS,
+                                                AND/OR WEBSITE-RELATED SERVICES, ARE PROVIDED ON AN &ldquo;AS IS&rdquo;
+                                                BASIS. WHILE WE TRY TO KEEP THE INFORMATION ON THE SERVICES AS ACCURATE
+                                                AS POSSIBLE, WE DISCLAIM ANY WARRANTY REGARDING ITS ACCURACY,
+                                                TIMELINESS, COMPLETENESS, QUALITY, DESIGN, CAPACITY, PERFORMANCE, OR
+                                                ACCURACY FOR ANY PARTICULAR PURPOSE. WE DISCLAIM ANY AND ALL WARRANTIES
+                                                EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+                                                MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+                                                NON-INFRINGEMENT. WE MAKE NO WARRANTY OR GUARANTEE THAT ACCESS TO OR USE
+                                                OF THE SERVICES WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR FREE,
+                                                THAT DEFECTS IN THE SERVICES OR CONTENT WILL BE CORRECTED, OR THAT THE
+                                                SERVICES OR CONTENT WILL OTHERWISE MEET YOUR NEEDS OR EXPECTATIONS.
+                                                COMPANY FURTHER DISCLAIMS ANY LIABILITY WHATSOEVER FOR LOSS, DAMAGE, OR
+                                                INJURY TO CUSTOMER OR THIRD PARTIES AS A RESULT OF ANY DEFECTS, LATENT
+                                                OR OTHERWISE, IN THE SERVICES OR CONTENT. YOU ASSUME FULL RESPONSIBILITY
+                                                FOR USING THE SERVICES, THE CONTENT, AND ANY LINKED WEBSITES ON THE
+                                                SERVICES (IF ANY), AND YOU UNDERSTAND AND AGREE THAT COMPANY AND ITS
+                                                AFFILIATES ARE NOT RESPONSIBLE OR LIABLE FOR ANY CLAIM, LOSS, OR DAMAGE
+                                                RESULTING FROM SUCH USE BY YOU OR ANY OTHER USER.</p>
+
+                                            <p>COMPANY DOES NOT WARRANT THAT ANY CONTENT AVAILABLE FOR DOWNLOAD THROUGH
+                                                THE SERVICES WILL BE FREE OF VIRUSES, WORMS, TROJAN HORSES, OR OTHER
+                                                DESTRUCTIVE PROGRAMMING. COMPANY DOES NOT WARRANT THAT ANY CONTENT
+                                                UPLOADED BY COMPANY, YOU OR ANY OTHER USER THROUGH OR TO THE SERVICES
+                                                WILL BE AVAILABLE, ACCURATE, COMPLETE, OR FREE FROM ERRORS. YOU ARE
+                                                RESPONSIBLE FOR IMPLEMENTING PROCEDURES SUFFICIENT TO SATISFY YOUR NEEDS
+                                                FOR DATA BACK UP AND SECURITY.</p>
+
+                                            <ol start="12">
+                                                <li><strong>LIMITATION OF LIABILITY REGARDING USE OF SERVICES</strong>
+                                                </li>
+                                            </ol>
+
+                                            <p>TO THE FULLEST EXTENT PERMITTED BY LAW, COMPANY, AND ANY THIRD PARTIES
+                                                MENTIONED ON THE SERVICES ARE NEITHER RESPONSIBLE NOR LIABLE FOR ANY
+                                                DIRECT, INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, EXEMPLARY,
+                                                PUNITIVE, OR</p>
+                                        </div>
+
+                                        <div>
+                                            <p>OTHER DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, THOSE RESULTING
+                                                FROM LOST PROFITS, LOST DATA, OR BUSINESS INTERRUPTION) ARISING OUT OF
+                                                OR RELATING IN ANY WAY TO THE SERVICES, CONTENT, OR INFORMATION
+                                                CONTAINED WITHIN THE SERVICES, WHETHER BASED ON WARRANTY, CONTRACT,
+                                                TORT, OR ANY OTHER LEGAL THEORY AND WHETHER OR NOT ADVISED OF THE
+                                                POSSIBILITY OF SUCH DAMAGES. YOUR SOLE REMEDY FOR DISSATISFACTION WITH
+                                                THE SERVICES OR CONTENT IS TO STOP USING THE SERVICES. YOU ACKNOWLEDGE
+                                                THIS PROVISIONS IS A LIQUIDATED DAMAGES PROVISION AND IS NOT A
+                                                PENALTY.TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT
+                                                SHALL COMPANY&rsquo;S TOTAL CUMULATIVE LIABILITY TO YOU FOR ANY AND ALL
+                                                CLAIMS ARISING OUT OF OR RELATING TO YOUR USE OF THE SERVICES OR
+                                                CONTENT, REGARDLESS OF THE FORM OF ACTION, EXCEED THE TOTAL AMOUNT OF
+                                                MONETARY CONSIDERATION, IF ANY, THAT YOU PAID TO COMPANY IN THE LAST
+                                                TWELVE (12) MONTHS. YOU ACKNOWLEDGE THIS PROVISIONS IS A LIQUIDATED
+                                                DAMAGES PROVISION AND IS NOT A PENALTY.</p>
+
+                                            <ol start="13">
+                                                <li><strong>GOVERNING LAW</strong></li>
+                                            </ol>
+
+                                            <p>These Terms and any dispute in connection with the Services shall be
+                                                governed by the laws of the State of South Carolina without regard to
+                                                its rules on conflicts or choice of law. Any legal suit, action or
+                                                proceeding arising out of, or related to, these Terms or the Services
+                                                shall be instituted exclusively in the federal courts of the United
+                                                States or the courts of the State of South Carolina in each case located
+                                                in Charleston County. You waive any and all objections to the exercise
+                                                of jurisdiction over you by such courts and to venue in such courts.</p>
+
+                                            <ol start="14">
+                                                <li><strong>GENERAL</strong></li>
+                                            </ol>
+
+                                            <p>In the event that any of the Terms are held by a court or other tribunal
+                                                of competent jurisdiction to be unenforceable, such provisions shall be
+                                                limited or eliminated to the minimum extent necessary so that these
+                                                Terms shall otherwise remain in full force and effect. These Terms
+                                                constitute the entire agreement between Company and you pertaining to
+                                                the subject matter hereof. Certain provisions of these Terms may be
+                                                superseded by expressly designated legal notices or terms located on
+                                                particular pages within the Services.</p>
+
+                                            <ol start="15">
+                                                <li><strong>CHANGES TO TERMS</strong></li>
+                                            </ol>
+
+                                            <p>We may revise and update these Terms from time to time in our sole
+                                                discretion. We will notify you of any changes we make to our Terms, such
+                                                as by e-mail address if you have elected to provide a contact e-mail
+                                                address or through a conspicuous banner or posting on the homepage(s)
+                                                and/or loading screen of our Services.</p>
+
+                                            <p>Your continued use of the Services following the posting of revised Terms
+                                                indicates your acceptance of, and agreement to, the changes. You are
+                                                expected to check this page from time to time so you are aware of any
+                                                changes, as they are binding on you.</p>
+
+                                            <ol start="16">
+                                                <li><strong>DIGITAL MILLENNIUM COPYRIGHT ACT NOTICE</strong></li>
+                                            </ol>
+
+                                            <p>If you believe that your copyrighted work has been copied in a way that
+                                                constitutes copyright infringement and is accessible on our Services,
+                                                please provide a notice compliant with the Digital Millennium Copyright
+                                                Act<strong> (DMCA)</strong> to Company&rsquo;s copyright agent
+                                                <strong>(DMCA Agent).</strong> For your complaint to be valid under the
+                                                DMCA, you must provide the following information in writing: (i) an
+                                                electronic or physical signature of a person authorized to act on behalf
+                                                of the copyright owner; (ii) identification of the copyrighted work that
+                                                you claim is being infringed; (iii) identification of the material that
+                                                is claimed to be infringing and where it is located on the Services;
+                                                (iv) information reasonably sufficient to permit Company to contact you,
+                                                such as your address, telephone number, and e-mail address; (v) a
+                                                statement that you have a good faith belief that use of the material in
+                                                the manner complained of is not authorized by the copyright owner, its
+                                                agent, or
+                                            </p>
+                                        </div>
+
+                                        <div>
+                                            <p>law; and (vi) a statement, made under penalty of perjury, that the above
+                                                information is accurate, and that you are the copyright owner or are
+                                                authorized to act on behalf of the owner.</p>
+
+                                            <p>The above information must be submitted to the DMCA Agent at the address
+                                                provided below in</p>
+
+                                            <h2><strong>CONTACT US.</strong></h2>
+                                        </div>
+
+                                        <ol start="17">
+                                            <li>CONTACT US</li>
+                                        </ol>
+
+                                        <p>Company can be contacted at:</p>
+
+                                        <p style="text-align: center;">Royall Stays LLC<br>
+                                            58 Shem Drive<br>
+                                            Mount Pleasant, SC 29464</p>
+
+                                        <p style="text-align: center;"><a href="/cdn-cgi/l/email-protection"
+                                                class="__cf_email__"
+                                                data-cfemail="244d4a424b64564b5d4548485750455d570a474b49">[email&#160;protected]</a><br>
+                                            (843) 936-1555</p>
+                                    </div>
+                                </div>
+                                <div class="pdf-info">
+                                    <div class="pdf-content">
+                                        <p>&nbsp;</p>
+
+                                        <div>
+                                            <h2 style="text-align: center;"><strong><a name="ROYALL_STAYS"></a>ROYALL
+                                                    STAYS</strong></h2>
+
+                                            <h2 style="text-align: center;"><strong><a name="Privacy_Policy"></a>PRIVACY
+                                                    POLICY</strong></h2>
+
+                                            <h5><strong>Last updated September 24, 2024</strong></h5>
+
+                                            <p>This privacy policy<a href="royallstays-privacy-policy.html">
+                                                </a>(&ldquo;Privacy Policy&rdquo;) describes how and why ROYALL STAYS,
+                                                LLC and its subsidiaries and affiliated companies and/or brands
+                                                (collectively, &ldquo;Company,&rdquo; &ldquo;we,&rdquo;
+                                                &ldquo;us,&rdquo; or &ldquo;our&rdquo;) that might collect, store, use,
+                                                and/or share (&ldquo;process&rdquo;) your information when you use our
+                                                services, including without limitation when you visit
+                                                https://royallstays.com (the &ldquo;Website&rdquo;) and/or applications
+                                                available at the Website, and/or engage with us in other related ways
+                                                (collectively, the &ldquo;Services&rdquo;).</p>
+
+                                            <h5><strong>BY USING THE SERVICES, YOU AGREE YOU (1) HAVE READ OUR TERMS OF
+                                                    USE AND THIS PRIVACY POLICY<a
+                                                        href="royallstays-privacy-policy.html"> </a>IN THEIR ENTIRETY;
+                                                    AND (2) UNDERSTAND, AND FULLY ACCEPT OUR TERMS OF USE AND THIS
+                                                    PRIVACY POLICY (COLLECTIVELY, THE &ldquo;TERMS&rdquo;). IF YOU DO
+                                                    NOT AGREE TO BE BOUND BY THE TERMS, YOU ARE NOT AUTHORIZED TO ACCESS
+                                                    OR USE OUR SERVICES AND MUST PROMPTLY DISCONTINUE USING AND EXIT THE
+                                                    SERVICES.</strong></h5>
+
+                                            <p>Reading this Privacy Policy<a href="royallstays-privacy-policy.html">
+                                                </a>will help you understand your privacy rights and choices. If you do
+                                                not agree with either the Terms or our policies and practices, you must
+                                                discontinue using and exit the Services promptly.</p>
+
+                                            <p><strong>1. WHAT INFORMATION DO WE COLLECT?</strong></p>
+
+                                            <p>We collect personal information that you voluntarily provide to us or is
+                                                collected automatically when you express an interest in obtaining
+                                                information about us or our products and Services, when you visit or
+                                                otherwise participate in activities on the Services, or when you contact
+                                                us.</p>
+
+                                            <h3><strong>Personally Identifiable Information (&ldquo;PII&rdquo;) you
+                                                    disclose to us.</strong></h3>
+
+                                            <p>The personally identifiable information (&ldquo;PII&rdquo;), which may
+                                                specifically identify an individual or business, that we collect depends
+                                                on the context of your interactions with us and the Services, the
+                                                choices you make, and the products and features you use. The personal
+                                                information we collect may include the following:</p>
+
+                                            <ul>
+                                                <li>names;</li>
+                                                <li>phone numbers;</li>
+                                                <li>email addresses;</li>
+                                                <li>mailing addresses;</li>
+                                                <li>contact preferences;</li>
+                                                <li>address of the Accommodation(s)</li>
+                                                <li>social media profiles (if you choose to connect to WiFi while using
+                                                    the Accommodations via social login);</li>
+                                                <li>device information</li>
+                                                <li>WiFi usage data</li>
+                                                <li>contact or authentication data; and/or</li>
+                                                <li>any other identifiers which you may be prompted to provide in
+                                                    connection with accessing or using the Website and/or Services.</li>
+                                            </ul>
+
+                                            <h2><strong>Non-Personally Identifying Information (&ldquo;Non-PII&rdquo;)
+                                                    automatically collected.</strong></h2>
+
+                                            <p>We automatically collect certain information when you visit, use, or
+                                                navigate the Services. This non- personally identifying information
+                                                (&ldquo;Non-PII&rdquo;) does not reveal your specific identity (like
+                                                your name or contact information) but may include device and usage
+                                                information, such as your IP address, browser and</p>
+                                        </div>
+
+                                        <div>
+                                            <p>device characteristics and history, operating system, language
+                                                preferences, referring URLs, device name, country, geolocation,
+                                                behavioral consumer profile, information about how and when you use our
+                                                Services, time spent on the Website and third party sites, pages
+                                                visited, links clicked, payment methods used, the pages that led you to
+                                                our Services, sand other technical information. This information is
+                                                primarily used to maintain the security and operation of our Services,
+                                                for our internal analytics and reporting purposes, and for assisting us
+                                                in providing you with target marketing and promotional content,
+                                                including, without limitation, related to your Accommodation.</p>
+
+                                            <p>&nbsp;The information we collect includes:</p>
+
+                                            <ul>
+                                                <li>&nbsp;log and usage data. Log and usage data is service-related,
+                                                    diagnostic, usage, and performance information our servers
+                                                    automatically collect when you access or use our Services and which
+                                                    we record in log files. Depending on how you interact with us, this
+                                                    log data may include your IP address, device information, browser
+                                                    type, and settings and information about your activity in the
+                                                    Services (such as the date/time stamps associated with your usage,
+                                                    pages and files viewed, searches, and other actions you take such as
+                                                    which features you use), device event information (such as system
+                                                    activity, error reports (sometimes called &rdquo;crash
+                                                    dumps&rdquo;), and hardware settings).</li>
+                                                <li>device data. We collect device data such as information about your
+                                                    computer, phone, tablet, or other device you use to access the
+                                                    Services. Depending on the device used, this device data may include
+                                                    information such as your IP address (or proxy server), device and
+                                                    application identification numbers, location, browser type, hardware
+                                                    model, Internet service provider and/or mobile carrier, operating
+                                                    system, and system configuration information.</li>
+                                                <li>location data. We collect geolocation data such as information about
+                                                    your device&rsquo;s location, which can be either precise or
+                                                    imprecise. How much information we collect depends on the type and
+                                                    settings of the device you use to access the Services. For example,
+                                                    we may use GPS and other technologies to collect geolocation data
+                                                    that tells us your current location (based on your IP address). You
+                                                    can opt out of allowing us to collect this information either by
+                                                    refusing access to the information or by disabling your Location
+                                                    setting on your device. However, if you choose to opt out, you may
+                                                    not be able to use certain aspects of the Services.</li>
+                                                <li>push notifications. We may request to send you push notifications
+                                                    regarding your certain features of the Services. If you wish to opt
+                                                    out from receiving these types of communications, you may turn them
+                                                    off in your device&rsquo;s settings.</li>
+                                                <li>payment information. In most events, your payment for an
+                                                    Accommodation is processed by a third-party payment provider
+                                                    (Stripe, Inc., https://stripe.com). You agree to abide by and be
+                                                    subject to the terms, conditions, and privacy policies of any and
+                                                    all third-party providers selected, in our sole discretion, with may
+                                                    change from time to time, in furtherance of providing the Services.
+                                                    We are not responsible for content on any third-party
+                                                    provider&rsquo;s platform or on any other site outside of the
+                                                    Website. In limited events, we may collect payment data to process
+                                                    certain payments, such as your credit card number; however, we do
+                                                    not store any payment data.</li>
+                                            </ul>
+
+                                            <ol start="2">
+                                                <li><strong>&nbsp;DO WE USE COOKIES OR OTHER TRACKING
+                                                        TECHNOLOGIES?</strong></li>
+                                            </ol>
+
+                                            <p>Like many businesses, we also collect information through cookies and
+                                                similar technologies. We may use cookies and similar tracking
+                                                technologies (like web beacons and pixels) to access or store
+                                                information.</p>
+
+                                            <p>&ldquo;Cookies&rdquo; (or browser cookies), which are small files placed
+                                                on the hard drive of your computer by the Website and/or Services to
+                                                deliver content specific to your interest, save passwords, and for other
+                                                purposes. When users visit the Website, a few lines of code will drop an
+                                                anonymous browser cookie. The cookie will store the site visit, but does
+                                                not store any sensitive information, such as visitor name, address or
+                                                any other</p>
+                                        </div>
+
+                                        <div>
+                                            <p>piece of information that might personally identify the visitor. The
+                                                cookie will be enabled for a set period of time, such as 60 or 90 days,
+                                                at which time, the cookie expires. If you choose not to accept the
+                                                cookie, certain areas and features of the Website and/or Services may be
+                                                partially or wholly restricted.</p>
+
+                                            <p>&ldquo;Web beacons&rdquo; (or clear gifs, pixel tags or web bugs), which
+                                                are tiny graphics with a unique identifier, similar in function to
+                                                cookies, are placed in the code of a webpage. Web beacons monitor the
+                                                traffic patterns of users from one page within our sites to another,
+                                                deliver or communicate with cookies, understand whether you have come to
+                                                the Website from an online advertisement displayed on a third-party
+                                                website, and improve Website and/or Services performance.</p>
+
+                                            <p>Some content, including advertisements, on the Website and/or Services
+                                                are served by third parties, including advertisers, ad networks and
+                                                servers, content providers, and application providers. These third
+                                                parties may use cookies, web beacons or other tracking technologies to
+                                                collect information about you when you use the Website. The information
+                                                they collect may be associated with your personal information or they
+                                                may collect information, including personal information, about your
+                                                online activities over time and across different websites and other
+                                                online services. They may use this information to provide you with
+                                                interest-based advertising or other targeted content. We do not control
+                                                these third parties&rsquo; tracking technologies or how they may be
+                                                used. If you have any questions about an advertisement or other targeted
+                                                content, you should contact the responsible provider directly.</p>
+
+                                            <ol start="3">
+                                                <li><strong>HOW DO WE PROCESS YOUR INFORMATION?</strong></li>
+                                            </ol>
+
+                                            <p>We process your personal information for a variety of reasons, depending
+                                                on how you interact with our Services, including:</p>
+
+                                            <ul>
+                                                <li><strong>to deliver and facilitate delivery of the Services</strong>.
+                                                    We may process your personal information to provide you with the
+                                                    Services.</li>
+                                                <li><strong>to process your booking. </strong>We may process your
+                                                    personal information, including, without limitation, sharing your
+                                                    personal information with the Host (as it is defined in our Terms of
+                                                    Use), to facilitate your booking for an Accommodation (as it is
+                                                    defined in our Terms of Use), and enable communications between you
+                                                    and the Host, as well as to facilitate other transactions you
+                                                    initiate with us.</li>
+                                                <li><strong>to respond to user inquiries/offer support.</strong> We may
+                                                    process your personal information to respond to your inquiries and
+                                                    solve any potential issues you might have with the requested
+                                                    service.</li>
+                                                <li><strong>to send administrative information.</strong> We may process
+                                                    your personal information to send you details about our products and
+                                                    services, changes to our Terms and policies, and other similar
+                                                    information.</li>
+                                                <li><strong>to enable user-to-user communications.</strong> We may
+                                                    process your personal information if you choose to use any of our
+                                                    offerings that allow for communication with another user.</li>
+                                                <li><strong>to request feedback.</strong> We may process your personal
+                                                    information when necessary to request feedback and to contact you
+                                                    about your use of our Services.</li>
+                                                <li><strong>to send you marketing and promotional
+                                                        communications.</strong> We may process the personal information
+                                                    you send to us for our marketing purposes, if this is in accordance
+                                                    with your marketing preferences. You can opt out of our marketing
+                                                    emails at any time by emailing us at <a
+                                                        href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                                                        data-cfemail="89e6f9fde6fcfdc9fbe6f0e8e5e5fafde8f0faa7eae6e4">[email&#160;protected]</a>.
+                                                    For more information, see &ldquo;WHAT ARE YOUR PRIVACY
+                                                    RIGHTS?&rdquo; below.</li>
+                                                <li><strong>to deliver targeted advertising.</strong> We may process
+                                                    your personal information to develop and display personalized
+                                                    content and advertising tailored to your interests, location, and
+                                                    more.</li>
+                                            </ul>
+                                        </div>
+
+                                        <div>
+                                            <ul>
+                                                <li><strong>to post testimonials</strong>. We may post your User Content
+                                                    (as it is defined in our Terms of Use), including but not limited
+                                                    to, testimonials on our Services or third-party websites relating to
+                                                    the Accommodations, that may contain personal information.</li>
+                                                <li><strong>to evaluate and improve our Services, products, marketing,
+                                                        and your experience.</strong> We may process your personal
+                                                    information when we believe it is necessary to identify usage
+                                                    trends, determine the effectiveness of our promotional campaigns,
+                                                    and to evaluate and improve our Services, products, marketing,
+                                                    Accommodations, and your experience.</li>
+                                                <li><strong>to determine the effectiveness of our marketing and
+                                                        promotional campaigns. </strong>We may process your personal
+                                                    information to better understand how to provide marketing and
+                                                    promotional campaigns that are most relevant to you.</li>
+                                                <li><strong>to provide and manage WiFi services throughout your
+                                                        Accommodation(s):</strong> We may process your PII in accordance
+                                                    with this Privacy Policy<a href="royallstays-privacy-policy.html">
+                                                    </a>throughout your Accommodation(s) to offer and manage WiFi
+                                                    services, using StayFi (https://stayfi.com) or any other similar
+                                                    third-party provider, including guest authentication, network
+                                                    access, and related marketing activities.</li>
+                                                <li><strong>to comply with our legal obligations and rights.</strong> We
+                                                    may process your personal information to comply with our legal
+                                                    obligations, respond to legal requests, and exercise, establish, or
+                                                    defend our legal rights.</li>
+                                                <li><strong>to fulfil other purposes.</strong> We may process your
+                                                    personal information to fulfil any other purpose as otherwise
+                                                    described to you at the point of collection.</li>
+                                            </ul>
+
+                                            <p>If you are located in Canada, this section applies to you: We may process
+                                                your information if you have given us specific permission (i.e., express
+                                                consent) to use your personal information for a specific purpose, or in
+                                                situations where your permission can be inferred (i.e., implied
+                                                consent). You can withdraw your consent at any time. In some exceptional
+                                                cases, we may be legally permitted under applicable law to process your
+                                                information without your consent, including, for example:</p>
+
+                                            <ul>
+                                                <li>If collection is clearly in the interests of an individual and
+                                                    consent cannot be timely obtained.</li>
+                                                <li>For investigations and fraud detection and prevention.</li>
+                                                <li>For business transactions provided certain conditions are met.</li>
+                                                <li>If it is contained in a witness statement and the collection is
+                                                    necessary to assess, process, or settle an insurance claim.</li>
+                                                <li>For identifying injured, ill, or deceased persons and communicating
+                                                    with next of kin.</li>
+                                                <li>If we have reasonable grounds to believe an individual has been, is,
+                                                    or may be victim of financial abuse.</li>
+                                                <li>If it is reasonable to expect collection and use with consent would
+                                                    compromise the availability or the accuracy of the information and
+                                                    the collection is reasonable for purposes related to investigating a
+                                                    breach of an agreement or a contravention of the laws of Canada or a
+                                                    province.</li>
+                                                <li>If disclosure is required to comply with a subpoena, warrant, court
+                                                    order, or rules of the court relating to the production of records.
+                                                </li>
+                                                <li>If it was produced by an individual in the course of their
+                                                    employment, business, or profession and the collection is consistent
+                                                    with the purposes for which the information was produced.</li>
+                                                <li>If the collection is solely for journalistic, artistic, or literary
+                                                    purposes.</li>
+                                                <li>If the information is publicly available and is specified by the
+                                                    regulations.</li>
+                                            </ul>
+
+                                            <ol start="4">
+                                                <li><strong>WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL
+                                                        INFORMATION?</strong></li>
+                                            </ol>
+                                        </div>
+
+                                        <div>
+                                            <p><strong>Vendors, Consultants, and Other Third-Party Service
+                                                    Providers</strong>. We may share your data with third- party
+                                                vendors, service providers, contractors, or agents (&ldquo;third
+                                                parties&rdquo;) who perform services for us or on our behalf and require
+                                                access to such information to do that work. The categories of third
+                                                parties we may share personal information with are as follows:</p>
+
+                                            <ul>
+                                                <li>payment processors;</li>
+                                                <li>ad networks;</li>
+                                                <li>communication &amp; collaboration tools;</li>
+                                                <li>sales, marketing, and trend analysis tools;</li>
+                                                <li>property management software;</li>
+                                                <li>pricing tools;</li>
+                                                <li>testing tools;</li>
+                                                <li>Website hosting service providers;</li>
+                                                <li>data analytics services;</li>
+                                                <li>data storage service providers;</li>
+                                                <li>social networks; and</li>
+                                                <li>retargeting platforms.</li>
+                                            </ul>
+
+                                            <p>We also may need to share your personal information with third parties in
+                                                the following situations:</p>
+
+                                            <ul>
+                                                <li><strong>Hosts.</strong> We share your personal information with the
+                                                    Host once you book your Accommodation to facilitate your
+                                                    Accommodation experience and to and enable communications between
+                                                    you and the Host.</li>
+                                                <li><strong>processing payment.</strong> We may share your personal
+                                                    information to facilitate payment of a booking and/or other
+                                                    transactions you initiate with us through a third-party service
+                                                    provider, such as Stripe or Stripe affiliated entities.</li>
+                                                <li><strong>business transfers.</strong> We may share or transfer your
+                                                    personal information in connection with, or during negotiations of,
+                                                    any merger, sale of company assets, financing, or acquisition of all
+                                                    or a portion of our business to another company.</li>
+                                                <li><strong>affiliates</strong>. We may share your information with our
+                                                    affiliates, if any, in which case we will require those affiliates
+                                                    to honor this Privacy Policy. Affiliates may include a parent
+                                                    company and any subsidiaries, joint venture partners, or other
+                                                    companies that we control or that are under common control with us.
+                                                </li>
+                                                <li><strong>business partners</strong>. We may share your information
+                                                    with our business partners to offer you certain products, services,
+                                                    or promotions.</li>
+                                                <li><strong>legal obligations.</strong> We may disclose information you
+                                                    provide, including your PII, if required to do so by law or if we
+                                                    believe, in our sole discretion, that disclosure is reasonably
+                                                    necessary to: (a) comply with federal, state, or local law, requests
+                                                    or orders from law enforcement, or any legal process (whether or not
+                                                    such disclosure is required by applicable law); (b) protect or
+                                                    defend us or a third party&rsquo;s rights or property; (c) protect
+                                                    someone&rsquo;s health or safety, such as when harm or violence
+                                                    against any person (including you) is threatened; and/or (d) prevent
+                                                    fraud.</li>
+                                                <li><strong>aggregate information.</strong> We may share aggregate
+                                                    information that does not include PII, and we may otherwise disclose
+                                                    Non-PII with third parties for industry analysis, demographic
+                                                    profiling, and other purposes. Any aggregate information shared in
+                                                    these contexts will not contain your PII.</li>
+                                                <li><strong>Google Ads</strong>. We also use Google Ads tracking
+                                                    technology to analyze website traffic and improve our advertising
+                                                    efforts. Google Ads uses cookies and similar technologies to collect
+                                                    information about your interactions with our Website, including but
+                                                    not limited to IP addresses, browser types,</li>
+                                            </ul>
+                                        </div>
+
+                                        <div>
+                                            <p>pages visited, and time spent on pages. This data helps us understand
+                                                user engagement and optimize our advertising strategies. The data we
+                                                collect may be shared with third-party processors, like Google Ads, to
+                                                aid in the analysis of website traffic and the enhancement of our
+                                                advertising initiatives. For more information on how Google Ads collects
+                                                and processes data, please visit Google&rsquo;s Privacy &amp; Terms. You
+                                                have the right to access, correct, delete, or limit the use of your
+                                                personal data, as well as to opt-out of data collection and targeted
+                                                advertising by adjusting your browser settings or utilizing opt-out
+                                                tools provided by Google Ads.</p>
+
+                                            <ul>
+                                                <li><strong>WiFi Providers</strong>. We utilize StayFi, a guest WiFi and
+                                                    marketing platform, to enhance services provided by your Host
+                                                    throughout your Accommodation(s). When you connect to the WiFi
+                                                    network powered by StayFi, we may collect additional information
+                                                    including your email address, name, phone number, social media
+                                                    profile (if you choose to connect via social login), device
+                                                    information, and your WiFi usage data. The data we collect is used
+                                                    to improve your stay experience, provide personalized services, and
+                                                    for marketing purposes.</li>
+                                            </ul>
+
+                                            <ol start="5">
+                                                <li><strong>THIRD PARTY WEBSITES</strong></li>
+                                            </ol>
+
+                                            <p>THE WEBSITE AND/OR SERVICES MAY CONTAIN LINKS TO THIRD PARTY OWNED AND/OR
+                                                OPERATED WEBSITES. <strong>WE ARE NOT RESPONSIBLE FOR THE PRIVACY
+                                                    PRACTICES OR THE CONTENT OF ANY THIRD PARTY WEBSITE. </strong>We
+                                                suggest that you contact these third parties directly for information
+                                                regarding their privacy, security, and data collection and distribution
+                                                policies prior to providing them with any information.</p>
+
+                                            <ol start="6">
+                                                <li><strong>HOW LONG DO WE KEEP YOUR INFORMATION?</strong></li>
+                                            </ol>
+
+                                            <p>When we no longer have a legitimate business need to process your
+                                                personal information, we will either delete or anonymize such
+                                                information, or, if this is not possible (for example, because your
+                                                personal information has been stored in backup archives), we will
+                                                securely store your personal information and isolate it from any further
+                                                processing until deletion is possible.</p>
+
+                                            <ol start="7">
+                                                <li><strong>HOW DO WE KEEP YOUR INFORMATION SAFE?</strong></li>
+                                            </ol>
+
+                                            <p>We have implemented appropriate and reasonable technical and
+                                                organizational security measures designed to protect the security of any
+                                                personal information we process. However, despite our safeguards and
+                                                efforts to secure your information, no electronic transmission over the
+                                                Internet or information storage technology can be guaranteed to be 100%
+                                                secure, so we cannot promise or guarantee that hackers, cybercriminals,
+                                                or other unauthorized third parties will not be able to defeat our
+                                                security and improperly collect, access, steal, or modify your
+                                                information. Although we will do our best to protect your personal
+                                                information, transmission of personal information to and from our
+                                                Services is at your own risk.</p>
+
+                                            <p>The safety and security of your information also depends on you. While
+                                                currently the Services do not require a password, in the event we have
+                                                given you (or where you have chosen) a password for access to certain
+                                                parts of our Website and/or Services, you are responsible for keeping
+                                                this password confidential. We ask you not to share your password with
+                                                anyone. We urge you to be careful about giving out information in public
+                                                areas of the Services like message boards. The information you share in
+                                                public areas may be viewed by any user of the Website and/or Services.
+                                            </p>
+
+                                            <p>WiFi services provided throughout your Accommodation(s) are powered by
+                                                StayFi and employ industry- standard security measures to protect your
+                                                information. However, by agreeing to this Privacy Policy, you
+                                                acknowledge that you are aware that public WiFi networks may have
+                                                inherent security risks, and you agree to use caution when transmitting
+                                                sensitive information over these networks.</p>
+
+                                            <p>All PII that you provide to us must be true, complete, and accurate, and
+                                                you must notify us of any changes to such personal information.</p>
+                                        </div>
+
+                                        <div>
+                                            <ol start="8">
+                                                <li><strong>DO WE COLLET INFORMATION FROM MINORS?</strong></li>
+                                            </ol>
+
+                                            <p>We do not knowingly solicit data from or market to children under
+                                                eighteen (18) years of age. By using the Services, you represent that
+                                                you are at least eighteen (18) years old or that you are the parent or
+                                                guardian of such a minor and consent to such minor dependent&rsquo;s use
+                                                of the Services. If we learn that personal information from users less
+                                                than eighteen (18) years of age has been collected, we will deactivate
+                                                the account and take reasonable measures to promptly delete such data
+                                                from our records. If you become aware of any data we may have collected
+                                                from anyone under the age of eighteen (18), please contact us at <a
+                                                    href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                                                    data-cfemail="8ae3e4ece5caf8e5f3ebe6e6f9feebf3f9a4e9e5e7">[email&#160;protected]</a><a
+                                                    href="/cdn-cgi/l/email-protection#e0898e868fa0928f99818c8c9394819993ce838f8d">
+                                                </a>with &ldquo;Minor Data Collected Notification&rdquo; in the subject
+                                                line.</p>
+
+                                            <ol start="9">
+                                                <li><strong>WHAT ARE YOUR PRIVACY RIGHTS?</strong></li>
+                                            </ol>
+
+                                            <p>The types of personal data we collect are listed in <strong>&ldquo;WHAT
+                                                    INFORMATION DO WE COLLECT&rdquo; </strong>above. If we are relying
+                                                on your consent to process your personal information, which may be
+                                                express and/or implied consent depending on the applicable law, you have
+                                                the right to withdraw your consent at any time. You can withdraw your
+                                                consent at any time by contacting us by using the contact details
+                                                provided in the section <strong>&ldquo;HOW CAN YOU CONTACT US ABOUT THIS
+                                                    NOTICE?&rdquo;</strong> below<a
+                                                    href="https://app.termly.io/dashboard/website/ff304fab-2633-4917-bea4-e596027d39e7/privacy-policy#contact">.
+                                                </a>Please refer to our contact information below. However, please note
+                                                that this will not affect the lawfulness of the processing of your
+                                                personal information before its withdrawal nor, when applicable law
+                                                allows, will it affect the processing of your personal information
+                                                conducted in reliance on lawful processing grounds other than consent.
+                                            </p>
+
+                                            <p>Opting out of marketing and promotional communications: You can
+                                                unsubscribe from our marketing and promotional communications at any
+                                                time by clicking on the unsubscribe link in the emails that we send, or
+                                                by contacting us using the details provided in the section
+                                                <strong>&ldquo;HOW CAN YOU CONTACT US ABOUT THIS NOTICE?&rdquo;</strong>
+                                                below. You will then be removed from the marketing lists. However, we
+                                                may still communicate with you &mdash; for example, to send you
+                                                service-related messages that are necessary for the administration and
+                                                use of your account, to respond to service requests, or for other
+                                                non-marketing purposes.
+                                            </p>
+
+                                            <p>You have the right to request information about the data collected
+                                                through our WiFi services powered by StayFi. You may also request to
+                                                delete this data or opt-out of certain data collection practices related
+                                                to our WiFi services. If you do not want us to share your information
+                                                with nonaffiliated or non-agent third parties for promotional purposes,
+                                                contact us using the details provided in the section <strong>&ldquo;HOW
+                                                    CAN YOU CONTACT US ABOUT THIS NOTICE?&rdquo; </strong>below.</p>
+
+                                            <p>Cookies and similar technologies: Most Web browsers are set to accept
+                                                cookies by default. If you prefer, you can usually choose to set your
+                                                browser to remove cookies and to reject cookies. If you choose to remove
+                                                cookies or reject cookies, this could affect certain features or
+                                                portions of our Services. We do not control third parties&rsquo;
+                                                collection or use of your information to serve interest-based
+                                                advertising. However, these third parties may provide you with ways to
+                                                choose not to have your information collected or used in this way. Most
+                                                web browsers maintain a &ldquo;help&rdquo; section on the toolbar that
+                                                provides more information about cookies. Please refer to this
+                                                &ldquo;help&rdquo; section for information on how to receive
+                                                notifications when you are receiving a new cookie and how to turn
+                                                cookies off.</p>
+
+                                            <ol start="10">
+                                                <li><strong>YOUR STATE PRIVACY RIGHTS</strong></li>
+                                            </ol>
+
+                                            <p>Residents of certain states, such as California, Maryland, Montana,
+                                                Nevada, and Texas, may have additional personal information rights and
+                                                choices. Please visit our State-Specific Privacy Policy<a
+                                                    href="royallstays-state-privacy-policy.html"> </a>for more
+                                                information about your state privacy rights. If you have questions or
+                                                comments about your privacy rights, you may email us at <a
+                                                    href="/cdn-cgi/l/email-protection" class="__cf_email__"
+                                                    data-cfemail="93fafdf5fcd3e1fceaf2ffffe0e7f2eae0bdf0fcfe">[email&#160;protected]</a>.
+                                            </p>
+
+                                            <ol start="11">
+                                                <li><strong>CONTROLS FOR DO-NOT-TRACK FEATURES</strong></li>
+                                            </ol>
+
+                                            <p>Most web browsers and some mobile operating systems and mobile
+                                                applications include a Do-Not-Track <strong>(&ldquo;DNT&rdquo;)</strong>
+                                                feature or setting you can activate to signal your privacy preference
+                                                not to have data about your</p>
+                                        </div>
+
+                                        <div>
+                                            <p>online browsing activities monitored and collected. At this stage no
+                                                uniform technology standard for recognizing and implementing DNT signals
+                                                has been finalized. As such, we do not currently respond to DNT browser
+                                                signals or any other mechanism that automatically communicates your
+                                                choice not to be tracked online. If a standard for online tracking is
+                                                adopted that we must follow in the future, we will inform you about that
+                                                practice in a revised version of this Privacy Policy.</p>
+
+                                            <ol start="12">
+                                                <li><strong>HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT
+                                                        FROM YOU?</strong></li>
+                                            </ol>
+
+                                            <p>Under applicable law, you or someone legally authorized to act on your
+                                                behalf <strong>(your &ldquo;authorized agent&rdquo;)</strong>, may make
+                                                a request to access, correct or delete your PII. You may, under
+                                                applicable law, also make a request to know or delete PII on behalf of
+                                                your child (however, please note, we do not knowingly collect any PII of
+                                                anyone under the age of eighteen (18). Requests or exercise of your
+                                                right(s) can be made by:</p>
+
+                                            <ul>
+                                                <li>emailing us at <a href="/cdn-cgi/l/email-protection"
+                                                        class="__cf_email__"
+                                                        data-cfemail="8fe6e1e9e0cffde0f6eee3e3fcfbeef6fca1ece0e2">[email&#160;protected]</a><a
+                                                        href="/cdn-cgi/l/email-protection#cfa6a1a9a08fbda0b6aea3a3bcbbaeb6bce1aca0a2">
+                                                    </a>with &ldquo;<strong>My PII Rights&rdquo; </strong>in the subject
+                                                    line.</li>
+                                                <li>calling us at (843) 936-1555</li>
+                                                <li>sending us a written request by mail to:</li>
+                                            </ul>
+
+                                            <p>Royall Stays LLC 58 Shem Drive</p>
+
+                                            <p>Mount Pleasant, SC 29464</p>
+
+                                            <p>A request or exercise of your right(s) must provide sufficient
+                                                information that allows us to reasonably verify you are the person about
+                                                whom we collected personal information or an authorized agent, and
+                                                should include: (i) the state of which you are a resident; (ii) a
+                                                description of your request/exercise of your right, with sufficient
+                                                detail that allows us to properly understand, evaluate, and respond; and
+                                                (iii) identifying personal information.</p>
+
+                                            <p>We cannot respond to your request or provide you with personal
+                                                information if we cannot verify your identity or authority to make the
+                                                request and confirm your information.</p>
+
+                                            <p>We will only use your information provided in the request to verify the
+                                                requestor&rsquo;s identity or authority to make said request. We may not
+                                                accommodate a request to change information if we believe the change
+                                                would violate any law or legal requirement or cause the information to
+                                                be incorrect.</p>
+
+                                            <ol start="13">
+                                                <li><strong>GOVERNING LAW</strong></li>
+                                            </ol>
+
+                                            <p>We control and operate the Website and provide the Services from the
+                                                United States. The Services is not intended to subject us to the laws or
+                                                jurisdiction of any state, country, or territory other than that of the
+                                                United States. We do not represent or warrant that the Services is
+                                                appropriate for use in any particular jurisdiction. Those who choose to
+                                                access the Services do so at their own initiative and are responsible
+                                                for complying with all applicable international, federal, state, and
+                                                local laws, rules, and regulations.</p>
+
+                                            <ol start="14">
+                                                <li><strong>INTERNATIONAL USERS</strong></li>
+                                            </ol>
+
+                                            <p>This section is applicable only to users who access, use, or interact
+                                                with the Services in countries outside the United States, including
+                                                without limitation the European Economic Area<strong>
+                                                    (&ldquo;EEA&rdquo;), </strong>and supplements certain sections of
+                                                this Privacy Policy<a href="royallstays-privacy-policy.html"> </a>and
+                                                provides additional information that should be read together with all
+                                                other sections of this Privacy Policy.<a
+                                                    href="royallstays-privacy-policy.html"> </a>To the extent there is
+                                                any conflict between this section and the other sections of the Privacy
+                                                Policy, this section shall govern.</p>
+                                        </div>
+
+                                        <p>The laws of some jurisdictions, such as the European Union, require companies
+                                            to tell you about the legal basis for using, sharing, or disclosing your
+                                            information. To the extent those laws apply, we may rely on the following
+                                            legal bases:</p>
+
+                                        <ul>
+                                            <li><strong>performance of a contract</strong>: where use of your
+                                                information is necessary to provide you with the Services under a
+                                                contract, for example the Terms of Use.</li>
+                                            <li><strong>legitimate interest:</strong> where use of your information is
+                                                necessary for our or others&rsquo; legitimate interests and where the
+                                                use is not outweighed by your rights and interests. Below are some
+                                                examples of such interests:</li>
+                                            <li>providing the Services;</li>
+                                            <li>providing and managing access to our systems</li>
+                                            <li>conducting compliance and risk management activities; and</li>
+                                            <li>building and managing business relationships;</li>
+                                            <li>marketing and promoting our content and services;</li>
+                                            <li>conducting security and fraud prevention activities;</li>
+                                            <li>recognizing and better understanding our users, including across
+                                                platforms;</li>
+                                            <li>improving the Services and developing new ones;</li>
+                                            <li><strong>legal obligation</strong>: where use of your information is
+                                                necessary to comply with laws and regulations such as those relating to
+                                                anti-bribery and corruption and anti-money-laundering, complying with
+                                                requests from government bodies or courts, or responding to litigation.
+                                            </li>
+                                            <li><strong>with consent:</strong> we may ask for your consent to process
+                                                your information in a certain way. Where we rely on this basis, you have
+                                                the right to withdraw your consent at any time &ndash; please see
+                                                <strong>&ldquo;WHAT ARE YOUR PRIVACY RIGHTS?&rdquo;</strong> section
+                                                above to do this.
+                                            </li>
+                                        </ul>
+
+                                        <ol start="15">
+                                            <li><strong>DO WE MAKE UPDATES TO THIS NOTICE?</strong></li>
+                                        </ol>
+
+                                        <p>We may update this Privacy Policy from time to time. The updated version will
+                                            be indicated by an updated &ldquo;last updated&rdquo; date and the updated
+                                            version will be effective as soon as it is accessible. If we make material
+                                            changes to this Privacy Policy, we may notify you either by prominently
+                                            posting a notice of such changes or by directly sending you a notification.
+                                            We encourage you to review this Privacy Policy frequently to be informed of
+                                            how we are protecting your information.</p>
+
+                                        <ol start="16">
+                                            <li><strong>HOW CAN YOU CONTACT US ABOUT THIS NOTICE?</strong></li>
+                                        </ol>
+
+                                        <p>We welcome your comments and questions regarding our privacy policies. If you
+                                            have any questions about this Privacy Policy, please contact us at:</p>
+
+                                        <p style="text-align: center;">Royall Stays LLC<br>
+                                            58 Shem Drive<br>
+                                            Mount Pleasant, SC 29464</p>
+
+                                        <p style="text-align: center;"><a href="/cdn-cgi/l/email-protection"
+                                                class="__cf_email__"
+                                                data-cfemail="89e0e7efe6c9fbe6f0e8e5e5fafde8f0faa7eae6e4">[email&#160;protected]</a><br>
+                                            (843) 936-1555</p>
+                                        <div class="privacy-form">
+                                            <form>
+                                                <input type="checkbox" id="acceptCheckbox">
+                                                <label for="acceptCheckbox">I agree to the Terms of Use and Privacy
+                                                    Policy.</label>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script>
+        function setCookie(name, value, days) {
+            var expires = "";
+            if (days) {
+                var date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+            }
+            document.cookie = name + "=" + (value || "") + expires + "; path=/";
+        }
+
+        // Helper function to get a cookie
+        function getCookie(name) {
+            var nameEQ = name + "=";
+            var ca = document.cookie.split(';');
+            for (var i = 0; i < ca.length; i++) {
+                var c = ca[i];
+                while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+                if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+            }
+            return null;
+        }
+
+        // Check if "termsAccepted" cookie is set
+        $(document).ready(function () {
+            var acceptedTerms = getCookie("termsAccepted");
+
+            // Show modal if cookie is not set
+            if (!acceptedTerms) {
+                $('#myModal').modal('show');
+            }
+
+            // Set the cookie and close the modal when checkbox is checked
+            $('#acceptCheckbox').change(function () {
+                if ($(this).is(':checked')) {
+                    setCookie("termsAccepted", "true", 1);
+                    $('#myModal').modal('hide');
+                }
+            });
+        });
+    </script>
+    <script src="front/assets/fancybox/jquery.fancybox.min.js"></script>
+    <script src="front/assets/owl/owl.carousel.min.js"></script>
+    <script src="front/js/home.js"></script>
+    <script>
+        var val = 0;
+        function functiondec($getter_setter, $show, $cal) {
+            val = parseInt($($getter_setter).val());
+            if (val > 0) {
+                val = val - 1;
+            }
+            $($getter_setter).val(val);
+            person1 = val;
+            person2 = parseInt($($cal).val());
+            $show_data = person1 + person2;
+            $show_actual_data = $show_data + " Guests";
+            if ($getter_setter == "#adults-data") {
+                $($getter_setter + '-show').html(val + " Adults");
+                if (val <= 1) {
+                    $($getter_setter + '-show').html(val + " Adult");
+                }
+            } else {
+                $($getter_setter + '-show').html(val + " Children");
+                if (val <= 1) {
+                    $($getter_setter + '-show').html(val + " Child");
+                }
+            }
+            $($show).val($show_actual_data);
+        }
+        function functioninc($getter_setter, $show, $cal) {
+            val = parseInt($($getter_setter).val());
+            val = (val * 1) + 1;
+            $($getter_setter).val(val);
+            person1 = val;
+            person2 = parseInt($($cal).val());
+            $show_data = person1 + person2;
+            $show_actual_data = $show_data + " Guests";
+            $($show).val($show_actual_data);
+            if ($getter_setter == "#adults-data") {
+                $($getter_setter + '-show').html(val + " Adults");
+                if (val <= 1) {
+                    $($getter_setter + '-show').html(val + " Adult");
+                }
+            } else {
+                $($getter_setter + '-show').html(val + " Children");
+                if (val <= 1) {
+                    $($getter_setter + '-show').html(val + " Child");
+                }
+            }
+        }
+    </script>
+    <script type="text/javascript">
+        var checkin = [];
+        var checkout = [];
+        $(function () {
+            $("#txtFrom").datepicker({
+                numberOfMonths: 1,
+                minDate: '@minDate',
+                dateFormat: 'yy-mm-dd',
+                beforeShowDay: function (date) {
+                    var string = jQuery.datepicker.formatDate('yy-mm-dd', date);
+                    return [checkin.indexOf(string) == -1];
+                },
+                onSelect: function (selected) {
+                    $("#submit-button-gaurav-data").hide();
+                    var dt = new Date(selected);
+                    dt.setDate(dt.getDate() + 1);
+                    $("#txtTo").datepicker("option", "minDate", dt);
+                    $("#txtTo").val('');
+                },
+                onClose: function () {
+                    $("#txtTo").datepicker("show");
+                }
+            });
+
+            $("#txtTo").datepicker({
+                numberOfMonths: 1,
+                dateFormat: 'yy-mm-dd',
+                beforeShowDay: function (date) {
+                    var string = jQuery.datepicker.formatDate('yy-mm-dd', date);
+                    return [checkout.indexOf(string) == -1]
+                },
+                onSelect: function (selected) {
+                    var dt = new Date(selected);
+                    dt.setDate(dt.getDate() - 1);
+                    $("#txtFrom").datepicker("option", "maxDate", dt);
+                    $.post("https://www.royallstays.com/checkajax-get-quote", { start_date: $("#txtFrom").val(), end_date: $("#txtTo").val(), book_sub: true, property_id: 1 }, function (data) {
+                        if (data.status == 400) {
+                        } else {
+                        }
+                    })
+                },
+                onClose: function () {
+                    $('.popover-1').addClass('opened');
+                }
+            });
+        });
+    </script>
+    <script>
+        const exploreAttractions = [
+            {
+                title: "Isle of Palms",
+                img: "uploads/locations/6894079d0387a.jpg",
+                url: "attractions/location/isle-of-palms.html"
+            },
+            {
+                title: "Surfside Beach",
+                img: "uploads/locations/68a8b8ff07acb.jpg",
+                url: "attractions/location/surfside-beach.html"
+            },
+            {
+                title: "Mount Pleasant",
+                img: "uploads/locations/65538552849a7.jpg",
+                url: "attractions/location/mount-pleasant.html"
+            },
+            {
+                title: "North Charleston",
+                img: "uploads/locations/655781f7e666a.jpg",
+                url: "attractions/location/north-charleston.html"
+            },
+        ];
+
+        const exploreAttraction = document.getElementById('explore-attraction');
+
+        // Generate cards
+        exploreAttractions.forEach((attraction) => {
+            const card = document.createElement('div');
+            card.className = 'col-6 col-md-4 col-lg-3';
+            card.innerHTML = `
+      <a href="${attraction.url}" class="image-card d-block text-white text-decoration-none">
+        <div class="image-card-inner">
+          <img src="${attraction.img}" alt="${attraction.title}">
+          <div class="image-card-title">${attraction.title}</div>
+        </div>
+      </a>
+    `;
+            exploreAttraction.appendChild(card);
+        });
+
+        // Hover event: use event bubbling correctly
+        exploreAttraction.addEventListener('mouseover', function (e) {
+            const hoveredCard = e.target.closest('.image-card');
+            if (!hoveredCard || !exploreAttraction.contains(hoveredCard)) return;
+
+            document.querySelectorAll('.image-card').forEach(card => {
+                card.classList.add('inactive');
+                card.classList.remove('active');
+            });
+
+            hoveredCard.classList.remove('inactive');
+            hoveredCard.classList.add('active');
+        });
+
+        // Remove effect on mouseout (anywhere)
+        exploreAttraction.addEventListener('mouseout', function (e) {
+            const toElement = e.relatedTarget;
+            const isInsideCard = toElement?.closest && toElement.closest('.image-card');
+            if (isInsideCard) return;
+
+            document.querySelectorAll('.image-card').forEach(card => {
+                card.classList.remove('inactive', 'active');
+            });
+        });
+    </script>
+
+
+
+
+</body>
+
+</html>

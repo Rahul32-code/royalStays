@@ -1,0 +1,8 @@
+@media (max-width: 540px){
+.policies p{
+        padding:0px;
+    }
+    section.about_wrapper.policies h2{
+       padding:0px; 
+    }
+}

@@ -1,0 +1,230 @@
+@media (max-width: 1366px){
+
+
+}
+@media (max-width: 1024px) and (min-width: 981px){
+    section.home-list h5 {
+    font-size: var(--f25);
+}
+}
+@media (max-width: 980px){
+    .search-bar form{
+    width: 100%;
+    position: relative;
+    bottom: 0px;
+    margin-top: var(--m20);
+    padding: var(--p20);
+    padding-bottom: 0;
+    margin-bottom: 0px;
+}
+.search-bar input{
+   line-height: 34px;
+    font-weight: 400;
+    border-radius: 0px;
+    padding: var(--p12) var(--p22) var(--p11) var(--p18);
+    height: 59px;
+    width: 100%;
+    border-radius: 25px;
+}
+
+.search-bar .col-3:before{
+    display:none;
+}
+.search-bar i {
+  top: 1.3rem;
+  right: 25px;
+}
+.search-bar .row {
+    gap: 2%;
+}
+.search-bar select{
+    height: 59px;
+    width: 100%;
+    line-height: 34px;
+    font-weight: 400;
+    border-radius: 0px;
+    padding: var(--p12) var(--p22) var(--p11) var(--p12);
+    background: transparent;
+    border: none;
+    text-indent: 32px;
+}
+.search-bar .col-3{
+    width: 49%;
+    margin-bottom: var(--m20);
+    padding-top: 0;
+    padding-bottom: 0;
+    padding-left: var(--p6);
+    padding-right: var(--p6);
+}
+.search-bar .col-3.md-12.sm-12.srch-btn {
+   width: 49%;
+    margin-bottom: 0px;
+    padding-left: 0;
+    margin-bottom: var(--m20);
+}
+.search-bar button.main-btn{
+    height: 60px;
+}
+.search-bar {
+    position: relative;
+    top: 0;
+    width: 100%;
+    padding-bottom: var(--p20);
+}
+section.home-list {
+    padding: var(--p50) var(--p12);
+}
+section.home-list .col-4 {
+    width: 49%;
+    flex-direction: column;
+}
+section.home-list .pro-img {
+    position: relative;
+    width: 100%;
+}
+section.home-list .pro-cont{
+    padding: var(--p25) var(--p20) var(--p5) var(--p20);
+    width: 100%;
+}
+.price-sec{
+    padding: var(--p5) var(--p20) var(--p25) var(--p20);
+    width: 100%;
+}
+section.home-list ul li{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+section.home-list .amn{
+    justify-content: center;
+    gap: 15px;
+}
+section.home-list .amn i {
+    margin-right: 0;
+    margin-bottom: 5px;
+    }
+    section.home-list .rating {
+    margin-bottom: 0;
+    text-align: left;
+}
+section.home-list ul{
+    gap: 15px;
+}
+.banner h1 {
+    margin-bottom: var(--m30);
+}
+a.sticky.main-btn {
+    display: block;
+}
+}
+@media (max-width: 600px){
+    section.home-list .col-4 {
+    width: 100%;
+}
+.shape-image img{
+    width:100%;
+}
+}
+@media (max-width: 540px){
+    section.home-list .how-we-value-heading h2 {
+    padding-top: 0;
+}
+section.home-list h5 {
+    font-size: var(--f24);
+    }
+    section.home-list h5 span{
+        font-size: var(--f18);
+    }
+    .search-bar .col-3 {
+    width: 100%;
+    margin-bottom: var(--m20);
+}
+.search-bar select{
+    text-indent: 30px;
+    background: transparent;
+    border: none;
+}
+.search-bar button.main-btn{
+    height:59px;
+}
+.search-bar {
+    bottom: -350px;
+}
+.search-bar form{
+    padding-bottom: var(--p20);
+}
+.search-bar .col-3.md-12.sm-12.srch-btn {
+    width: 100%;
+}
+section.home-list {
+    padding: var(--p40) var(--p12);
+}
+.how-we-value-heading h4{
+    font-size: 18px;
+    text-align: center;
+}
+.how-we-value-heading h3{
+    margin-bottom: 0px;
+    font-size: 25px;
+}
+section.home-list h3.title {
+    font-size: var(--f20);
+    height:auto;
+}
+section.home-list p.adr{
+    height:auto;
+}
+a.sticky.main-btn {
+    transform: rotate(0deg);
+    position: fixed;
+    width: 100%;
+    text-align: center;
+    left: 0;
+    right: 0;
+    top: auto;
+    bottom: 0;
+    border-radius: 0px;
+}
+section.home-list .pro-cont{
+    padding: var(--p24) var(--p14);
+}
+footer .copyright {
+    padding-bottom: var(--p60);
+}
+section.home-list .pro{
+    margin-top: 0px;
+}
+}
+@media (max-width: 375px){
+    section.home-list ul li{
+        text-align: center;
+    }
+}
+@media (max-width: 360px){
+    section.home-list h5 {
+    font-size: var(--f22);
+}
+    .how-we-value-heading h4 {
+    font-size: 16px;
+}
+.how-we-value-heading h3 {
+    font-size: 22px;
+}
+section.home-list img.img-fluid {
+    height: 250px;
+}
+section.home-list h3.title {
+    height: auto;
+    font-size: var(--f19);
+}
+section.home-list .pro-cont .desc, section.home-list .bottom p{
+    font-size: var(--f14);
+}
+}
+@media (max-width: 320px){
+    section.home-list ul li {
+    text-align: center;
+    font-size: var(--f13);
+}
+}

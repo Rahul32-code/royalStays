@@ -1,0 +1,137 @@
+
+/*About company css*/
+.abt-right {
+    width: 50%;
+    float: left;
+    margin-right: 20px;
+    position: relative;
+}
+
+section.about-us-home .abt-co-img-left {
+    border-radius: 0;
+    position: relative;
+    left: 0px;
+    top: 0;
+    width: 100%;
+}
+.abt-left{
+    min-height: 660px;
+}
+
+section.about-us-home .head-sec {
+    text-align: left;
+    margin-bottom: 0;
+    margin-top: var(--m10);
+}
+section.about-us-home ul.key-points {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+section.about-us-home li{
+    width: 50%;
+    margin-bottom: var(--m10);
+    font-weight: 400;
+    color: var(--para-color);
+    display: flex;
+    align-items: center;
+}
+
+section.about-us-home i{
+    font-size: var(--f14);
+    margin-right: var(--m10);
+    font-weight: 900;
+    width: 22px;
+    height: 22px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--other-color);
+}
+section.about-us-home h4{
+    color: var(--black-color);
+    font-weight: 600;
+}
+section.about-us-home .head-sec p {
+    color: var(--heading-color);
+}
+section.about-us-home p {
+    max-height: auto;
+ 
+}
+section.about-us-home .col-6.abt-right img{
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+section.about-us-home .col-6.abt-co-img-left{
+    width: 100%;
+    height: 320px;
+    margin-bottom: var(--m20);
+}
+section.about-us-home .col-6.abt-co-img-left img{
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+section.about-us-home .col-6.abt-co-img-right{
+    width: 100%;
+    height: 320px;
+}
+section.about-us-home .col-6.abt-co-img-right img{
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+section.about-us-home .col-6{
+    padding: var(--p10);
+    position: relative;
+}
+section.about-us-home .col-6.abt-right .row{
+    flex-direction: column;
+}
+section.about-us-home h2{
+color: var(--black-color);
+    font-weight: 600;
+    margin-bottom: var(--m10);
+}
+section.about-us-home i{
+    background: var(--other-color);
+    color: var(--white-color);
+}
+.bsns{
+    position: absolute;
+    top: 50%;
+    background: #ffffffb5;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 2px #000;
+}
+.bsns p{
+    text-align: center;
+    margin-top: var(--m20);
+    font-size: var(--f18);
+    color: var(--heading-color);
+}
+.features{
+    margin-bottom: var(--m30);
+}
+.features li{
+    font-family: var(--primary-font);
+    color: var(--black-color);
+    font-size: var(--f16);
+    line-height: 30px;
+    letter-spacing: 0.05em;
+    color: var(--black-color);
+}
+

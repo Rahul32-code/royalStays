@@ -1,0 +1,63 @@
+.memory-section .row, .row .rev{
+    margin-bottom: 6rem;
+}
+
+.memory-section .memory-image img{
+    width: 110%;
+    display: block;
+    height: 650px;
+    object-fit: cover;
+    box-shadow: 0px 0px 4px #060606;
+    max-width: 107%;
+    position: absolute;
+}
+.memory-section .img {
+    width: 58.33333333%;
+    position: relative;
+}
+.memory-section .content {
+    width: 41.66666667%;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.memory-section .memory-item {
+    position: relative;
+    box-shadow: 0px 0px 5px #060606;
+    right: 0;
+    top: 0px;
+    background: #fff;
+    min-height: 435px;
+    z-index: 1;
+    padding: var(--p20);
+    height: auto;
+}
+.memory-section h2{
+    font-size: var(--f30);
+    margin-bottom: var(--m10);
+}
+
+.memory-section .dot {
+    position: absolute;
+    right: -2rem;
+    bottom: -3.6rem;
+    left: auto;
+    text-align: end;
+    width: fit-content;
+}
+
+.memory-section .rev .memory-image img{
+    right:0px;
+}
+.memory-section .row:nth-child(even) .dot {
+    left: -2rem;
+}
+
+.memory-image {
+    height: 650px;
+    position: relative;
+}
+.memory-section .row.align-items-center {
+    margin: 0px;
+}

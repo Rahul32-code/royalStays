@@ -1,0 +1,609 @@
+@media (max-width: 1400px){
+    section.featured-pro .pro-cont{
+        padding: var(--p20) var(--p15);
+    }
+}
+@media (max-width: 1366px){
+ section.home-list ul{
+     padding: var(--p15) var(--p10) var(--p15);
+ }
+section.home-list ul li{
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+section.home-list ul i{
+    margin-right:0px;
+}
+.search-bar form{
+    width: 100%;
+}
+.search-bar button.main-btn{
+    font-size: var(--f15);
+}
+}
+@media (max-width: 1024px) and (min-width: 981px){
+    #model-form .modal-dialog{
+        width: 600px;
+    }
+.search-bar .col-3{
+    padding-left: var(--p5);
+}
+  .search-bar button.main-btn{
+      font-size: var(--f14);
+  }
+  .search-bar form{
+      width:99%;
+  }
+.video-cont h1{
+    font-size: var(--f70);
+}
+div#guestsss{
+    min-width: 240px;
+}
+section.featured-pro .col-md-4 {
+    flex: 0 0 auto;
+    width: 50%;
+}
+
+}
+@media (max-width: 980px){
+     #model-form .modal-dialog{
+        width: 600px;
+    }
+    .search-bar .row{
+        gap: 2%;
+    }
+    .video-sec {
+    width: 100%;
+    height: 550px;
+    position: relative;
+}
+.search-bar form{
+    width: 100%;
+    position: relative;
+    bottom: 0px;
+    margin-top: var(--m20);
+    padding: var(--p20);
+    margin-bottom: 0px;
+}
+.search-bar input{
+    line-height: 34px;
+    font-weight: 400;
+    border-radius: 0px;
+    padding: var(--p12) var(--p22) var(--p11) var(--p18);
+    height: 59px;
+    /* background: #f5f5f5; */
+    /* border: 1px solid #e0e0e0; */
+}
+.search-bar .col-3:before{
+    display:none;
+}
+.search-bar i {
+    top: 1.3rem;
+    /* font-size: var(--f18); */
+    /* left: 25px; */
+    /* right: auto; */
+}
+.search-bar select{
+    height: 59px;
+    width: 100%;
+    line-height: 34px;
+    font-weight: 400;
+    border-radius: 0px;
+    padding: var(--p12) var(--p22) var(--p11) var(--p12);
+    /* background: #f5f5f5; */
+    /* border: 1px solid #e0e0e0; */
+    /* text-indent: 32px; */
+}
+.search-bar .col-3{
+    width: 49%;
+    margin-bottom: var(--m20);
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.search-bar .col-3.md-12.sm-12.srch-btn {
+    width: 100%;
+    margin-bottom: 0px;
+    padding-left: 0px;
+}
+.search-bar button.main-btn{
+    height: 60px;
+}
+.video-cont{
+    bottom:0px;
+}
+.video-cont h1{
+    font-size: var(--f55);
+}
+.video-cont p{
+    font-size: var(--f22);
+}
+.video-cont .scroll a{
+    display: flex;
+    justify-content: center;
+}
+.scroll .text{
+    margin-left:0px;
+}
+section.video-banner{
+    height: 770px;
+}
+.search-bar {
+   position: absolute;
+    bottom: -280px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    z-index:2;
+}
+section.abt-cta .head-sec h2{
+    font-size: var(--f50);
+}
+section.abt-cta {
+    padding: var(--p100) var(--p12);
+}
+section.home-list {
+    padding: var(--p50) var(--p12);
+}
+section.home-list .col-4 {
+    width: 100%;
+}
+.about-bsns{
+    padding: var(--p60) var(--p12);
+}
+
+.how-we-value-wrapp {
+    padding: var(--p50) var(--p12);
+}
+.how-we-value-wrapp .col-lg-4 {
+    width: 49%;
+}
+
+section.booking-area .col-6.md-12.sm-12.img{
+    width: 100%;
+    margin-bottom: var(--m30);
+}
+section.booking-area .col-6.md-12.sm-12.cont {
+    width: 100%;
+}
+
+section.about-us-home .col-5.abt-left{
+    width: 100%;
+    margin-top: var(--m30);
+}
+section.about-us-home .col-7.abt-right {
+    width: 100%;
+}
+section.about-us-home .abt-co-img{
+    padding-right: 0;
+}
+section.about-home .col-5 {
+    flex: 0 0 auto;
+    width: 100%;
+}
+section.about-home .col-7.md-12.sm-12{
+    width: 100%;
+    margin-top: var(--m30);
+    padding: 0 var(--p12);
+}
+section.about-home img{
+    height: 400px;
+}
+section.about-home .about-img .main-about-img{
+    width:100%;
+}
+section.location-list .col-4 {
+    width: 49%;
+}
+section.business .box {
+    padding: 50px 50px;
+    }
+    section.business .col-6 {
+    flex: 0 0 auto;
+    width: 100%;
+}
+section.testimonial .item{
+    width: 80%;
+}
+.how-we-value-wrapp .col-md-4{
+    width: 50%;
+}
+  #myModal .popup-content h3 {
+    font-size: var(--f32);
+  }
+    .privacy-pdf.d-flex{
+    flex-direction: column;
+    height: 70vh;
+  }
+  .privacy-pdf .pdf-info{
+    padding: 25px;
+  }
+  #myModal.show .modal-dialog{
+    max-width: 80%;
+  }
+}
+@media (max-width: 540px){
+   #myModal .popup-content h3 {
+    font-size: var(--f28);
+  }
+  #myModal form.newsletter-data{
+    align-items: flex-start;
+  }
+  #myModal form.newsletter-data input{
+    margin-top: 5px;
+  }
+    #model-form .modal-dialog {
+    width: 90%;
+}
+#model-form .modal-dialog .row{
+    flex-direction: column-reverse;
+}
+#model-form .col-6 {
+    width: 100%;
+}
+#model-form img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+#model-form .col-6.cont-left{
+    padding-top: var(--p30);
+}
+#model-form h2{
+    font-size: var(--f24);
+}
+    .video-sec {
+    width: 100%;
+    height: 300px;
+    position: relative;
+}
+  .privacy-pdf iframe{
+    height: 400px;
+  }
+.owl-carousel .owl-stage-outer{
+    padding:0px;
+}
+.video-cont{
+    padding-top: 0px;
+}
+section.video-banner {
+    height: 720px;
+}
+.video-cont h1 {
+    font-size: var(--f40);
+}
+.video-cont p {
+    font-size: var(--f18);
+}
+.video-sec button#play, .video-sec button#pause {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    z-index: 1;
+    text-align: center;
+    padding: 0px 9px;
+    width: 45px;
+    height: 45px;
+    display: block;
+}
+.search-bar .col-3 {
+    width: 100%;
+    margin-bottom: var(--m20);
+}
+.search-bar button.main-btn{
+    height:59px;
+}
+.search-bar {
+    bottom: -430px;
+}
+.search-bar form{
+    padding-bottom: var(--p20);
+}
+.search-bar .col-3.md-12.sm-12.srch-btn {
+    width: 100%;
+}
+section.about-us-home {
+    padding-top: 40px;
+}
+section.about-us-home .col-6 {
+    padding: 0px;
+    position: relative;
+    width: 100%;
+}
+section.about-us-home .col-6.abt-right img {
+    height: 250px;
+    }
+   section.about-us-home .col-6.abt-left {
+    margin-top: 20px;
+}
+section.location-list .col-4 {
+    width: 100%;
+}
+section.business .box {
+    padding: 40px 40px;
+}
+section.business {
+    padding: var(--p60) 0;
+    }
+    section.business h2 {
+    font-size: var(--f32);
+}
+section.testimonial .item {
+    width: 90%;
+}
+section.testimonial .owl-dots {
+    display: none;
+}
+section.testimonial div#thumbs {
+    width: 100%;
+    margin: auto;
+}
+div#big {
+    z-index: 2;
+}
+.how-we-value-wrapp .col-md-4 {
+    width: 100%;
+    }
+    .how-we-value-wrapp .atr-cont{
+        padding: var(--p20) var(--p20);
+    }
+    .how-we-value-wrapp .atr-cont h4{
+        font-size: var(--f21);
+    }
+    .how-we-value-wrapp img.img-fluid{
+        height: 350px;
+    }
+    section.location-list .content-area{
+        padding: var(--p20) var(--p20);
+    }
+section.home-list {
+    padding: var(--p40) var(--p12);
+}
+.how-we-value-heading h4{
+    font-size: 18px;
+}
+.shape-image img{
+    width:100%;
+}
+.how-we-value-heading h3{
+    font-size: 25px;
+}
+.how-we-value-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.how-we-value-wrapp {
+    padding: var(--p40) var(--p12);
+}
+section.home-list h3.title{
+    height:auto;
+    font-size: var(--f21);
+}
+section.home-list p.adr{
+    height:auto;
+}
+section.home-list .pro-cont{
+    padding: var(--p24) var(--p14);
+}
+section.about-us-home .col-7.abt-right {
+    width: 100%;
+    padding: 0px;
+}
+section.about-us-home .abt-co-img-right {
+    text-align: left;
+    z-index: 1;
+    transform: translateY(0%) translateX(0px);
+    position: relative;
+    top: 0;
+    margin-top: var(--m20);
+}
+section.about-us-home .abt-co-img-right img{
+    height: 300px;
+    width:100%;
+}
+section.about-us-home .abt-co-img-left img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+section.about-us-home .col-5.abt-left{
+    padding:0px;
+}
+section.about-home .col-5, section.featured-pro .col-md-4{
+    padding:0px;
+}
+section.about-home .col-7.md-12.sm-12{
+    padding:0 0px;
+}
+section.about-home img{
+    height:350px;
+}
+section.about-home .col-6.dash-top{
+    width: 75px;
+    padding: 0px;
+    margin-bottom: var(--m10);
+}
+
+section.about-home .abt-cont{
+    max-height: 385px;
+}
+
+section.featured-pro img.img-fluid {
+    height: 300px;
+}
+section.featured-pro h5 span{
+    font-size: var(--f22);
+}
+section.featured-pro h3.title{
+    font-size: var(--f20);
+    height: 27px;
+}
+.about-bsns{
+    padding: var(--p50) var(--p12);
+}
+.about-bsns h5, .about-bsns h2{
+    font-size: var(--f25);
+}
+.about-bsns p{
+    font-size: var(--f16);
+}
+
+.how-we-value-wrapp .col-lg-4 {
+    width: 100%;
+}
+.how-we-value-wrapp .col-md-4 a{
+    display: block;
+}
+.single-box img {
+    height: 404px;
+    object-fit: cover;
+}
+.single-box .content h3, .single-box .hover-content h3{
+    font-size: 21px;
+    height: 31px;
+}
+section.booking-area .how-we-value-heading h4{
+    font-size: 18px;
+}
+section.booking-area .how-we-value-heading h3{
+    font-size: 25px;
+}
+section.booking-area .col-6.md-12.sm-12.img{
+    padding:0px;
+}
+section.booking-area .box{
+    display:none;
+}
+section.booking-area .col-6.md-12.sm-12.img img{
+    height: 350px;
+}
+section.booking-area .box-area h3 {
+    font-size: var(--f18);
+}
+  .privacy-pdf.d-flex{
+    flex-direction: column;
+    height: 50vh;
+  }
+  #myModal.show .modal-dialog {
+        max-width: 100%;
+    }
+  .privacy-pdf .pdf-info {
+        padding: 15px;
+    }
+  .privacy-pdf .pdf-info h1{
+  font-size: 28px;
+  }
+  .privacy-pdf .pdf-info h2{
+  font-size: 26px;
+  }
+  .privacy-pdf .pdf-info h3{
+  font-size: 24px;
+  }
+  .privacy-pdf .pdf-info h4{
+  font-size: 21px;
+  }
+  .privacy-pdf .pdf-info h5{
+  font-size: 19px;
+  }
+  .privacy-pdf .pdf-info h6{
+  font-size: 17px;
+  }
+}
+@media (max-width: 400px){
+   
+}
+@media (max-width: 384px){
+   
+}
+@media (max-width: 380px){
+  
+}
+
+@media (max-width: 360px){
+ .video-sec{
+     height: 300px;
+ }
+section.about-us-home .head-sec {
+    text-align: left;
+    margin-bottom: 0;
+}
+.how-we-value-heading h4 {
+    font-size: 16px;
+}
+.how-we-value-heading h3 {
+    font-size: 22px;
+}
+section.home-list img.img-fluid{
+    height: 250px;
+}
+section.home-list h5 span{
+    font-size: var(--f21);
+}
+section.home-list h3.title {
+    height: auto;
+    font-size: var(--f19);
+}
+.about-bsns h5, .about-bsns h2 {
+    font-size: var(--f22);
+}
+section.booking-area .how-we-value-heading h4 {
+    font-size: 16px;
+}
+section.booking-area .how-we-value-heading h3 {
+    font-size: 22px;
+}
+section.booking-area .col-6.md-12.sm-12.img img {
+    height: 300px;
+}
+section.booking-area .box-area h3 {
+    font-size: var(--f17);
+}
+section.location-list img{
+    height: 250px;
+}
+section.business h2 {
+    font-size: var(--f28);
+}
+.how-we-value-wrapp img.img-fluid {
+    height: 300px;
+}
+section.gallery-section img {
+    height: 150px;
+    object-fit: cover;
+}
+section.about-us-home i{
+    margin-top: 3px;
+    min-width: 22px;
+}
+section.about-us-home li{
+    align-items: flex-start;
+}
+section.location-list .content-area{
+    bottom: 0px;
+}
+
+}
+@media (max-width: 320px){
+    #model-form .col-6.cont-left {
+    padding: var(--p20) var(--p20);
+    padding-top: var(--p20);
+}
+#model-form h2 {
+    font-size: var(--f22);
+}
+#model-form img{
+    height: 150px;
+}
+   section.home-list ul li{
+       text-align: center;
+       font-size: var(--f13);
+   }
+   section.business {
+    padding: var(--p40) 0;
+}
+section.business .box {
+    padding: 30px 30px;
+}
+}

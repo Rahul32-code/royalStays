@@ -1,0 +1,31 @@
+body::before {
+    content: "TSSG TECH";
+    position: fixed;
+    left: 50%;
+    top: 45%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    font-size: 8vw;
+    color: rgba(0, 0, 0, 0.12);
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+    z-index: 9999;
+    mix-blend-mode: multiply;
+}
+
+body::after {
+    content: "It Solution";
+    position: fixed;
+    left: 50%;
+    top: 60%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    font-size: 4.5vw;
+    color: rgba(0, 0, 0, 0.12);
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+    z-index: 9999;
+    mix-blend-mode: multiply;
+}

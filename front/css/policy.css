@@ -1,50 +1,50 @@
-section.about_wrapper.policies a{
-  text-decoration:underline;
-  color: #4f654e;
+section.about_wrapper.policies a {
+  text-decoration: underline;
+  color: #00a9dd;
 }
-section.about_wrapper.policies li{
+section.about_wrapper.policies li {
   font-family: var(--primary-font);
   color: var(--black-color);
   font-size: var(--f16);
   line-height: 30px;
   letter-spacing: 0.05em;
   margin-bottom: 5px;
-  list-style:initial;
+  list-style: initial;
 }
-section.about_wrapper.policies ul{
-  list-style:disc;
-  padding-left:35px;
-  margin-bottom:15px;
+section.about_wrapper.policies ul {
+  list-style: disc;
+  padding-left: 35px;
+  margin-bottom: 15px;
 }
-section.about_wrapper.policies ul ul{
- margin-top:15px; 
+section.about_wrapper.policies ul ul {
+  margin-top: 15px;
 }
-section.about_wrapper.policies ol{
+section.about_wrapper.policies ol {
   list-style: decimal;
-  padding-left:35px;
-  margin-bottom:15px;
+  padding-left: 35px;
+  margin-bottom: 15px;
 }
-section.about_wrapper.policies ol li{
+section.about_wrapper.policies ol li {
   list-style: decimal;
 }
-section.about_wrapper.policies ol ol{
-  margin-top:15px; 
+section.about_wrapper.policies ol ol {
+  margin-top: 15px;
 }
-table{
+table {
   border: 1px solid;
-  margin-bottom:30px;
+  margin-bottom: 30px;
 }
-table th{
+table th {
   padding: 10px;
   background: var(--secondary-color);
   border: 1px solid #000;
   color: var(--black-color);
 }
-table td{
+table td {
   padding: 10px;
   border: 1px solid #000;
   color: var(--black-color);
 }
-table td:first-child{
-  font-weight:bold;
+table td:first-child {
+  font-weight: bold;
 }

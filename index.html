@@ -22,7 +22,7 @@
     <link rel="stylesheet" href="front/assets/owl/owl.carousel.min.css">
     <link rel="stylesheet" href="front/css/home.css">
     <link rel="stylesheet" href="front/css/home-responsive.css">
-    <link rel="stylesheet" href="front/css/watermark.css">
+    <!-- <link rel="stylesheet" href="front/css/watermark.css"> -->
     <style>
         .image-card {
             border-radius: 15px;
@@ -68,6 +68,157 @@
         .image-card.inactive img {
             filter: grayscale(100%) brightness(80%);
         }
+
+        .social-bar a {
+            display: inline-block;
+            text-decoration: none;
+            color: inherit;
+            font-size: 24px;
+            padding: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .social-bar a i {
+            display: inline-block;
+            font-size: 24px;
+        }
+
+        /* Styling the LinkedIn icon with a ring */
+        .linkedin-icon i {
+            position: relative;
+            z-index: 1;
+        }
+
+        .linkedin-icon {
+            position: relative;
+            border: 3px solid #fff;
+            /* LinkedIn Blue */
+            border-radius: 50%;
+            padding: 10px;
+            margin: 5px;
+            width: 50px;
+            height: 50px;
+        }
+
+        .linkedin-icon i {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 18px;
+            /* Smaller size inside the ring */
+        }
+
+        /* Hover effect for all icons */
+        .social-bar a:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+    <style>
+        .about-us-home {
+            padding: 80px 0;
+            background-color: #f9f9f9;
+        }
+
+        .about-us-home .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .abt-right {
+            padding: 15px;
+        }
+
+        .abt-left {
+            padding: 15px;
+        }
+
+        .head-sec p {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .about-heading {
+            font-size: 36px;
+            font-weight: 700;
+            margin-top: 20px;
+            color: #333;
+        }
+
+        .about-text {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #555;
+            margin-top: 15px;
+            text-align: justify;
+        }
+
+        .features {
+            list-style: none;
+            margin-top: 30px;
+            padding: 0;
+        }
+
+        .features h4 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .features li {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+        }
+
+        .features li i {
+            color: #0077b5;
+            margin-right: 10px;
+        }
+
+        .pro .main-btn {
+            display: inline-block;
+            background-color: #0077b5;
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .pro .main-btn:hover {
+            background-color: #005f8c;
+            transform: translateY(-3px);
+        }
+
+        .abt-co-img img {
+            border-radius: 10px;
+            box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .years-business {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-top: 15px;
+            letter-spacing: 1px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            font-weight: 600;
+            color: #0077b5;
+            margin-bottom: 20px;
+        }
     </style>
 
 
@@ -89,7 +240,7 @@
                             <ul class="navbar-nav">
                                 <li class="nav-item active"> <a class="nav-link" href="index.html">Home </a> </li>
                                 <li class="nav-item"><a class="nav-link" href="about-us.html"> About us</a></li>
-                                <li class="nav-item dropdown">
+                                <!-- <li class="nav-item dropdown">
                                     <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
                                         aria-expanded="false">
                                         Vacation Rentals
@@ -120,7 +271,7 @@
                                                 Beach</a></li>
 
                                     </ul>
-                                </li>
+                                </li> -->
 
 
                                 <li class="nav-item"><a class="nav-link" href="contact-us.html"> Contact us </a></li>
@@ -131,12 +282,18 @@
                 </div>
                 <div class="col-2 right">
                     <ul class="social-bar gap-2">
-                        <a href="https://www.instagram.com/royallstays/" target="_BLANK"><i
-                                class="fa-brands fa-instagram " style="font-size: 2rem;"></i></a>
-                        <a href="https://www.facebook.com/" target="_BLANK"><i class="fab fa-facebook-f"
-                                style="font-size: 2rem;"></i></a>
+                        <a href="https://www.instagram.com/royallstays/" target="_BLANK" class="linkedin-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/" target="_BLANK" class="linkedin-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.twitter.com/" target="_BLANK" class="linkedin-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
                     </ul>
                 </div>
+
             </div>
         </div>
     </header>
@@ -316,41 +473,48 @@
     <!-- about section start -->
     <section class="about-us-home" id="abt">
         <div class="container">
-            <div class="row">
-                <div class="col-6 abt-right">
-                    <div class="row abt-co-img">
-                        <div class="col-6 abt-co-img-left"><img src="uploads/cms/654e698220491.jpg" class="img-fluid"
-                                alt=""></div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-12 abt-right">
+                    <div class="abt-co-img">
+                        <div class="col-12">
+                            <img src="uploads/cms/654e698220491.jpg" class="img-fluid rounded"
+                                alt="Royall Stays Property">
+                        </div>
                     </div>
-                    <div class="bsns">
-                        <p>25+ years of Business</p>
+                    <div class="bsns mt-4">
+                        <p class="years-business">25+ years of Business</p>
                     </div>
                 </div>
-                <div class="col-6 abt-left">
+
+                <div class="col-lg-6 col-md-12 abt-left">
                     <div class="head-sec">
-                        <p>About us</p>
+                        <p class="section-title">About Us</p>
                     </div>
                     <div class="abt-cont">
-                        <h2 data-aos="zoom-in-right" data-aos-duration="1500">Royall Stays</h2>
-
-                        <p>A family run luxury vacation company that owns and manages rental homes in Mount Pleasant,
+                        <h2 class="about-heading" data-aos="zoom-in-right" data-aos-duration="1500">Royall Stays</h2>
+                        <p class="about-text">
+                            A family-run luxury vacation company that owns and manages rental homes in Mount Pleasant,
                             North Charleston, and the Greater Charleston Area. We are a team of professional hosts that
-                            provide guests with a 5-star experience, the very best local recommendations and bespoke
-                            services.</p>
+                            provide guests with a 5-star experience, the very best local recommendations, and bespoke
+                            services.
+                        </p>
                     </div>
                     <ul class="features">
-                        <h4>We're here because we're good at this</h4>
+                        <h4>Why We're the Best at What We Do</h4>
                         <li><i class="fa-solid fa-arrow-right"></i> Save on Booking Fees</li>
                         <li><i class="fa-solid fa-arrow-right"></i> Save on Additional Admin Fees</li>
-                        <li><i class="fa-solid fa-arrow-right"></i> Client Care</li>
-                        <li><i class="fa-solid fa-arrow-right"></i> Memories Start at the Same Place</li>
-                        <li><i class="fa-solid fa-arrow-right"></i> Relationship Building</li>
+                        <li><i class="fa-solid fa-arrow-right"></i> Excellent Client Care</li>
+                        <li><i class="fa-solid fa-arrow-right"></i> Creating Memorable Experiences</li>
+                        <li><i class="fa-solid fa-arrow-right"></i> Building Lasting Relationships</li>
                     </ul>
-                    <div class="pro"><a href="about-us.html" class="main-btn">View More +</a></div>
+                    <div class="pro">
+                        <a href="about-us.html" class="main-btn">Learn More +</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
+
 
     <!-- Properties section start -->
     <section class="home-list" style="display:block;">
@@ -364,7 +528,6 @@
                 <div class="col-4 col-md-4 col-sm-12">
                     <div class="pro-img">
                         <a href="the-jade---park-circle--mins-to-dwtn-and-beaches-63e7a25deffc07002a87f9da.html">
-                            <!-- Replace with the actual image URL after downloading/uploading -->
                             <img src="https://img.freepik.com/premium-vector/modern-hous…style-vector-illustration_852896-40885.jpg?w=1480"
                                 class="img-fluid" alt="Open Floor Plan with Seating for 10+">
                         </a>
@@ -433,6 +596,42 @@
                         </div>
                     </div>
                 </div>
+                <div class="col-4 col-md-4 col-sm-12">
+                    <div class="pro-img">
+                        <a href="the-jungle-house-63cdba321d239d0040d88130.html">
+                            <!-- Replace with the actual image URL after downloading/uploading -->
+                            <img src="https://img.freepik.com/premium-photo/photo-new-luxury-house-design_597316-257.jpg?w=1480"
+                                class="img-fluid" alt="Jungle House">
+                        </a>
+                        <h5><span>$ 480</span> / Night</h5>
+                        <div class="view"><a href="#"><i class="fa-solid fa-arrow-right"></i></a></div>
+                        <div class="featured">
+                            <span>House</span>
+                        </div>
+                    </div>
+                    <div class="pro-cont">
+                        <div class="rating"><span class="rating-count"><i class="fa-solid fa-star checked"></i><i
+                                    class="fa-solid fa-star checked"></i><i class="fa-solid fa-star checked"></i><i
+                                    class="fa-solid fa-star checked"></i><i class="fa-solid fa-star checked"></i></span>
+                        </div>
+                        <h3 class="title">
+                            <a href="the-jungle-house-63cdba321d239d0040d88130.html">Jungle House/ Pet Friendly/ Luxury
+                                New Edisto Home</a>
+                        </h3>
+                        <p class="adr"><i class="fa-solid fa-location-dot"></i>407 Jungle Rd, Edisto Island, SC 29438,
+                            USA</p>
+                        <div class="amn">
+                            <ul class="first">
+                                <li>4 Bedrooms</li>
+                                <li>|</li>
+                                <li>4 Bathrooms</li>
+                            </ul>
+                            <ul class="last">
+                                <li>10 Guests</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
             </div>
             <div class="pro">
                 <a href="properties.html" class="main-btn">View More +</a>
@@ -447,7 +646,6 @@
         <div class="container">
             <div class="how-we-value-heading">
                 <h2>Explore Attractions</h2>
-                <h6>Nearby Things To do.</h6>
             </div>
 
             <div class="location-card container py-5">
